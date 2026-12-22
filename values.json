@@ -1,952 +1,1555 @@
 {
   "format": 1,
-  "updated_at": "2026-11-30T20:02:22Z",
+  "updated_at": "2026-12-22T14:52:39Z",
   "source": "bloxfruitsvalues.com",
   "items": [
     {
       "name": "Dragon (West)",
       "type": "fruit",
-      "value": 2880000000,
+      "value": 3060000000,
       "demand": 8,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 2840000000,
+      "trade_high": 3110000000,
+      "wanted": 2381,
+      "offered": 2244,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Dragon (West)",
       "type": "permanent",
-      "value": 5640000000,
-      "demand": null,
-      "trend": "overpaid"
+      "value": 6120000000,
+      "demand": 9,
+      "trend": "overpaid",
+      "wanted": 2377,
+      "offered": 2242,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Mammoth",
       "type": "fruit",
       "value": 10000000,
       "demand": 5,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 10000000,
+      "trade_high": 10000000,
+      "wanted": 610,
+      "offered": 3500,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Mammoth",
       "type": "permanent",
-      "value": 2160000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 2280000000,
+      "demand": 4,
+      "trend": "underpaid",
+      "wanted": 610,
+      "offered": 3509,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Spirit",
       "type": "fruit",
       "value": 10000000,
       "demand": 7,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 10000000,
+      "trade_high": 10000000,
+      "wanted": 654,
+      "offered": 2484,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Spirit",
       "type": "permanent",
-      "value": 2400000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 2550000000,
+      "demand": 4,
+      "trend": "underpaid",
+      "wanted": 655,
+      "offered": 2495,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Control",
       "type": "fruit",
       "value": 90000000,
       "demand": 7,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 80000000,
+      "trade_high": 90000000,
+      "wanted": 3631,
+      "offered": 9876,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Control",
       "type": "permanent",
-      "value": 4860000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 4770000000,
+      "demand": 7,
+      "trend": "underpaid",
+      "wanted": 3631,
+      "offered": 9876,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Venom",
       "type": "fruit",
-      "value": 110000000,
-      "demand": 8,
-      "trend": "fluctuating"
+      "value": 180000000,
+      "demand": 10,
+      "trend": "overpaid",
+      "trade_low": 91200000,
+      "trade_high": 110000000,
+      "wanted": 7556,
+      "offered": 14713,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Shadow",
       "type": "fruit",
       "value": 6500000,
       "demand": 5,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 5500000,
+      "trade_high": 10000000,
+      "wanted": 350,
+      "offered": 2190,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Shadow",
       "type": "permanent",
-      "value": 2250000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 2400000000,
+      "demand": 4,
+      "trend": "underpaid",
+      "wanted": 350,
+      "offered": 2195,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Lightning",
       "type": "fruit",
       "value": 20000000,
       "demand": 6,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 15400000,
+      "trade_high": 20000000,
+      "wanted": 2986,
+      "offered": 6204,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Lightning",
       "type": "permanent",
-      "value": 1860000000,
-      "demand": null,
-      "trend": null
+      "value": 2040000000,
+      "demand": 7,
+      "trend": "stable",
+      "wanted": 2995,
+      "offered": 6219,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Pain",
       "type": "fruit",
       "value": 10000000,
       "demand": 5,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 8130000,
+      "trade_high": 10000000,
+      "wanted": 546,
+      "offered": 3643,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Pain",
       "type": "permanent",
-      "value": 1980000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 2100000000,
+      "demand": 5,
+      "trend": "underpaid",
+      "wanted": 550,
+      "offered": 3647,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Portal",
       "type": "fruit",
       "value": 10000000,
       "demand": 10,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 10000000,
+      "trade_high": 15000000,
+      "wanted": 3991,
+      "offered": 5411,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Portal",
       "type": "permanent",
-      "value": 1740000000,
-      "demand": null,
-      "trend": null
+      "value": 1890000000,
+      "demand": 8,
+      "trend": "overpaid",
+      "wanted": 3997,
+      "offered": 5422,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Buddha",
       "type": "fruit",
       "value": 10000000,
       "demand": 10,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 10000000,
+      "trade_high": 15000000,
+      "wanted": 4779,
+      "offered": 5171,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Buddha",
       "type": "permanent",
-      "value": 1350000000,
-      "demand": null,
-      "trend": null
+      "value": 1470000000,
+      "demand": 8,
+      "trend": "overpaid",
+      "wanted": 4787,
+      "offered": 5180,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Blizzard",
       "type": "fruit",
       "value": 5000000,
       "demand": 5,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 4350000,
+      "trade_high": 6000000,
+      "wanted": 437,
+      "offered": 1401,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Blizzard",
       "type": "permanent",
-      "value": 2070000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 2160000000,
+      "demand": 4,
+      "trend": "underpaid",
+      "wanted": 438,
+      "offered": 1404,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Dragon (East)",
       "type": "fruit",
-      "value": 2400000000,
+      "value": 2550000000,
       "demand": 8,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 2360000000,
+      "trade_high": 2550000000,
+      "wanted": 2585,
+      "offered": 1553,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Dragon (East)",
       "type": "permanent",
-      "value": 5640000000,
-      "demand": null,
-      "trend": "overpaid"
+      "value": 6120000000,
+      "demand": 9,
+      "trend": "overpaid",
+      "wanted": 2592,
+      "offered": 1554,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Creation",
       "type": "fruit",
       "value": 2000000,
       "demand": 2,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 1500000,
+      "trade_high": 3630000,
+      "wanted": 59,
+      "offered": 959,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Creation",
       "type": "permanent",
-      "value": 1440000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 1530000000,
+      "demand": 3,
+      "trend": "underpaid",
+      "wanted": 59,
+      "offered": 960,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Phoenix",
       "type": "fruit",
       "value": 2750000,
       "demand": 3,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 1950000,
+      "trade_high": 3500000,
+      "wanted": 120,
+      "offered": 984,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Phoenix",
       "type": "permanent",
-      "value": 1740000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 1890000000,
+      "demand": 3,
+      "trend": "underpaid",
+      "wanted": 122,
+      "offered": 992,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Sound",
       "type": "fruit",
       "value": 2500000,
       "demand": 4,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 93,
+      "offered": 857,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Sound",
       "type": "permanent",
-      "value": 1620000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 1770000000,
+      "demand": 3,
+      "trend": "underpaid",
+      "wanted": 93,
+      "offered": 858,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Spider",
       "type": "fruit",
       "value": 1500000,
       "demand": 2,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 83,
+      "offered": 549,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Spider",
       "type": "permanent",
-      "value": 1500000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 1590000000,
+      "demand": 3,
+      "trend": "underpaid",
+      "wanted": 83,
+      "offered": 550,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Love",
       "type": "fruit",
       "value": 1500000,
       "demand": 3,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 1150000,
+      "trade_high": 2000000,
+      "wanted": 74,
+      "offered": 507,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Love",
       "type": "permanent",
-      "value": 1380000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 1470000000,
+      "demand": 3,
+      "trend": "underpaid",
+      "wanted": 74,
+      "offered": 507,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Quake",
       "type": "fruit",
       "value": 1000000,
       "demand": 2,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 96,
+      "offered": 331,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Quake",
       "type": "permanent",
-      "value": 1110000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 1200000000,
+      "demand": 3,
+      "trend": "underpaid",
+      "wanted": 96,
+      "offered": 331,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Magma",
       "type": "fruit",
       "value": 1150000,
       "demand": 5,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "wanted": 563,
+      "offered": 404,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Magma",
       "type": "permanent",
-      "value": 870000000,
-      "demand": null,
-      "trend": "stable"
+      "value": 960000000,
+      "demand": 7,
+      "trend": "stable",
+      "wanted": 564,
+      "offered": 405,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Light",
       "type": "fruit",
       "value": 800000,
       "demand": 2,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 399,
+      "offered": 266,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Light",
       "type": "permanent",
-      "value": 720000000,
-      "demand": null,
-      "trend": null
+      "value": 780000000,
+      "demand": 7,
+      "trend": "stable",
+      "wanted": 401,
+      "offered": 266,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Ghost",
       "type": "fruit",
       "value": 800000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 26,
+      "offered": 109,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Ghost",
       "type": "permanent",
-      "value": 825000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 885000000,
+      "demand": 2,
+      "trend": "underpaid",
+      "wanted": 26,
+      "offered": 109,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Rubber",
       "type": "fruit",
       "value": 700000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 25,
+      "offered": 102,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Rubber",
       "type": "permanent",
-      "value": 780000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 825000000,
+      "demand": 2,
+      "trend": "underpaid",
+      "wanted": 25,
+      "offered": 104,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Kitsune",
       "type": "fruit",
-      "value": 480000000,
-      "demand": 10,
-      "trend": "overpaid"
+      "value": 510000000,
+      "demand": 8,
+      "trend": "overpaid",
+      "trade_low": 451000000,
+      "trade_high": 506000000,
+      "wanted": 7203,
+      "offered": 10581,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Kitsune",
       "type": "permanent",
-      "value": 4860000000,
-      "demand": null,
-      "trend": null
+      "value": 4770000000,
+      "demand": 9,
+      "trend": "overpaid",
+      "wanted": 7203,
+      "offered": 10581,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Diamond",
       "type": "fruit",
       "value": 1000000,
       "demand": 2,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 43,
+      "offered": 99,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Diamond",
       "type": "permanent",
-      "value": 630000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 660000000,
+      "demand": 3,
+      "trend": "underpaid",
+      "wanted": 43,
+      "offered": 99,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Eagle",
       "type": "fruit",
       "value": 800000,
       "demand": 2,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 75,
+      "offered": 50,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Eagle",
       "type": "permanent",
-      "value": 615000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 630000000,
+      "demand": 2,
+      "trend": "underpaid",
+      "wanted": 75,
+      "offered": 50,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Ice",
       "type": "fruit",
       "value": 550000,
       "demand": 2,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 330000000,
+      "trade_high": 490000000,
+      "wanted": 495,
+      "offered": 221,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Ice",
       "type": "permanent",
-      "value": 480000000,
-      "demand": null,
-      "trend": null
+      "value": 450000000,
+      "demand": 6,
+      "trend": "stable",
+      "wanted": 495,
+      "offered": 221,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Sand",
       "type": "fruit",
       "value": 420000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 75,
+      "offered": 35,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Sand",
       "type": "permanent",
-      "value": 540000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 510000000,
+      "demand": 2,
+      "trend": "underpaid",
+      "wanted": 76,
+      "offered": 35,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Dark",
       "type": "fruit",
       "value": 400000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 510000000,
+      "trade_high": 640000000,
+      "wanted": 546,
+      "offered": 124,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Dark",
       "type": "permanent",
       "value": 600000000,
-      "demand": null,
-      "trend": null
+      "demand": 3,
+      "trend": "stable",
+      "wanted": 546,
+      "offered": 124,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Flame",
       "type": "fruit",
       "value": 250000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 310000000,
+      "trade_high": 370000000,
+      "wanted": 319,
+      "offered": 145,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Flame",
       "type": "permanent",
       "value": 330000000,
-      "demand": null,
-      "trend": null
+      "demand": 2,
+      "trend": "stable",
+      "wanted": 320,
+      "offered": 145,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Spike",
       "type": "fruit",
       "value": 180000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 104000000,
+      "trade_high": 120000000,
+      "wanted": 41,
+      "offered": 20,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Spike",
       "type": "permanent",
       "value": 120000000,
-      "demand": null,
-      "trend": null
+      "demand": 1,
+      "trend": "stable",
+      "wanted": 41,
+      "offered": 20,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Smoke",
       "type": "fruit",
       "value": 100000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 80000000,
+      "trade_high": 110000000,
+      "wanted": 69,
+      "offered": 20,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Smoke",
       "type": "permanent",
-      "value": 90000000,
-      "demand": null,
-      "trend": null
+      "value": 60000000,
+      "demand": 1,
+      "trend": "stable",
+      "wanted": 69,
+      "offered": 20,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Bomb",
       "type": "fruit",
       "value": 80000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 48000000,
+      "trade_high": 70000000,
+      "wanted": 97,
+      "offered": 24,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Bomb",
       "type": "permanent",
-      "value": 70000000,
-      "demand": null,
-      "trend": null
+      "value": 50000000,
+      "demand": 1,
+      "trend": "stable",
+      "wanted": 97,
+      "offered": 24,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Spring",
       "type": "fruit",
       "value": 60000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 40000000,
+      "trade_high": 50000000,
+      "wanted": 63,
+      "offered": 14,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Spring",
       "type": "permanent",
-      "value": 50000000,
-      "demand": null,
-      "trend": null
+      "value": 40000000,
+      "demand": 1,
+      "trend": "stable",
+      "wanted": 63,
+      "offered": 14,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Yeti",
       "type": "fruit",
       "value": 70000000,
       "demand": 6,
-      "trend": "underpaid"
+      "trend": "stable",
+      "trade_low": 66700000,
+      "trade_high": 80000000,
+      "wanted": 4543,
+      "offered": 3022,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Yeti",
       "type": "permanent",
-      "value": 3060000000,
-      "demand": null,
-      "trend": null
+      "value": 3240000000,
+      "demand": 6,
+      "trend": "underpaid",
+      "wanted": 4551,
+      "offered": 3023,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Blade",
       "type": "fruit",
       "value": 50000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 20000000,
+      "trade_high": 25000000,
+      "wanted": 100,
+      "offered": 91,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Blade",
       "type": "permanent",
       "value": 20000000,
-      "demand": null,
-      "trend": null
+      "demand": 2,
+      "trend": "stable",
+      "wanted": 100,
+      "offered": 91,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Spin",
       "type": "fruit",
       "value": 7500,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 18000000,
+      "trade_high": 20000000,
+      "wanted": 60,
+      "offered": 31,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Spin",
       "type": "permanent",
       "value": 15000000,
-      "demand": null,
-      "trend": null
+      "demand": 1,
+      "trend": "stable",
+      "wanted": 60,
+      "offered": 31,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Rocket",
       "type": "fruit",
       "value": 5000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 106,
+      "offered": 228,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Rocket",
       "type": "permanent",
       "value": 10000000,
-      "demand": null,
-      "trend": null
+      "demand": 1,
+      "trend": "stable",
+      "wanted": 107,
+      "offered": 229,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Parrot",
       "type": "limited",
-      "value": 8580000000,
+      "value": 8940000000,
       "demand": 4,
-      "trend": "stable"
+      "trend": "stable",
+      "wanted": 14,
+      "offered": 9,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Permanent Dragon Token",
       "type": "limited",
       "value": null,
       "demand": 6,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "wanted": 97,
+      "offered": 19,
+      "changed_on": "2026-11-13"
     },
     {
       "name": "Dragon Token",
       "type": "limited",
       "value": null,
       "demand": 4,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "wanted": 9,
+      "offered": 4,
+      "changed_on": "2026-11-13"
     },
     {
       "name": "Eclipse",
       "type": "limited",
       "value": null,
       "demand": 10,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "wanted": 71,
+      "offered": 43,
+      "changed_on": "2026-11-25"
     },
     {
       "name": "Fruit Notifier",
       "type": "gamepass",
-      "value": 2640000000,
+      "value": 2790000000,
       "demand": 9,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 2510000000,
+      "trade_high": 2930000000,
+      "wanted": 299,
+      "offered": 67,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Dark Blade",
       "type": "gamepass",
-      "value": 780000000,
+      "value": 825000000,
       "demand": 9,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 810000000,
+      "trade_high": 1010000000,
+      "wanted": 1475,
+      "offered": 245,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Mythical Scrolls",
       "type": "gamepass",
-      "value": 1110000000,
+      "value": 1200000000,
       "demand": 4,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 1170000000,
+      "trade_high": 1430000000,
+      "wanted": 65,
+      "offered": 35,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Gas",
       "type": "fruit",
       "value": 60000000,
       "demand": 10,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 60000000,
+      "trade_high": 67500000,
+      "wanted": 6375,
+      "offered": 4715,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Gas",
       "type": "permanent",
-      "value": 2340000000,
-      "demand": null,
-      "trend": "stable"
+      "value": 2490000000,
+      "demand": 7,
+      "trend": "stable",
+      "wanted": 6375,
+      "offered": 4715,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Legendary Scrolls",
       "type": "gamepass",
-      "value": 510000000,
+      "value": 480000000,
       "demand": 3,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 490000000,
+      "trade_high": 600000000,
+      "wanted": 60,
+      "offered": 28,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "+1 Fruit Storage",
       "type": "gamepass",
       "value": 270000000,
       "demand": 10,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 270000000,
+      "trade_high": 330000000,
+      "wanted": 3477,
+      "offered": 831,
+      "changed_on": "2026-11-25"
     },
     {
       "name": "2x Mastery",
       "type": "gamepass",
       "value": 300000000,
       "demand": 10,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 300000000,
+      "trade_high": 358000000,
+      "wanted": 1259,
+      "offered": 554,
+      "changed_on": "2026-11-15"
     },
     {
       "name": "2x Money",
       "type": "gamepass",
       "value": 300000000,
       "demand": 10,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 300000000,
+      "trade_high": 390000000,
+      "wanted": 1280,
+      "offered": 429,
+      "changed_on": "2026-11-15"
     },
     {
       "name": "2x Boss Drops",
       "type": "gamepass",
       "value": 180000000,
       "demand": 8,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 110000000,
+      "trade_high": 210000000,
+      "wanted": 419,
+      "offered": 113,
+      "changed_on": "2026-11-15"
     },
     {
       "name": "Fast Boats",
       "type": "gamepass",
       "value": 180000000,
       "demand": 9,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 180000000,
+      "trade_high": 288000000,
+      "wanted": 916,
+      "offered": 168,
+      "changed_on": "2026-11-15"
     },
     {
       "name": "Purple Lightning",
       "type": "limited",
-      "value": 5970000000,
+      "value": 5860000000,
       "demand": 7,
-      "trend": "stable"
+      "trend": "overpaid",
+      "trade_low": 5210000000,
+      "trade_high": 5940000000,
+      "wanted": 288,
+      "offered": 174,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Yellow Lightning",
       "type": "limited",
-      "value": 120000000,
-      "demand": 8,
-      "trend": null
+      "value": 510000000,
+      "demand": 10,
+      "trend": "overpaid",
+      "trade_low": 168000000,
+      "trade_high": 406000000,
+      "wanted": 6416,
+      "offered": 4945,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Green Lightning",
       "type": "limited",
-      "value": 180000000,
-      "demand": 7,
-      "trend": "stable"
+      "value": 450000000,
+      "demand": 9,
+      "trend": "overpaid",
+      "trade_low": 204000000,
+      "trade_high": 373000000,
+      "wanted": 3364,
+      "offered": 3970,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Meme-Meme",
       "type": "limited",
-      "value": 5850000000,
+      "value": 6370000000,
       "demand": 7,
-      "trend": "underpaid"
+      "trend": "overpaid",
+      "trade_low": 5760000000,
+      "trade_high": 6580000000,
+      "wanted": 93,
+      "offered": 65,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Tiger",
       "type": "fruit",
       "value": 80000000,
       "demand": 7,
-      "trend": "underpaid"
+      "trend": "stable",
+      "trade_low": 74700000,
+      "trade_high": 88900000,
+      "wanted": 4953,
+      "offered": 4779,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Tiger",
       "type": "permanent",
-      "value": 3060000000,
-      "demand": null,
-      "trend": null
+      "value": 3240000000,
+      "demand": 6,
+      "trend": "underpaid",
+      "wanted": 4965,
+      "offered": 4786,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Rose Quartz Diamond",
       "type": "limited",
       "value": 180000000,
-      "demand": 5,
-      "trend": "stable"
+      "demand": 4,
+      "trend": "stable",
+      "trade_low": 160000000,
+      "trade_high": 180000000,
+      "wanted": 154,
+      "offered": 244,
+      "changed_on": "2026-11-24"
     },
     {
       "name": "Emerald Diamond",
       "type": "limited",
-      "value": 150000000,
-      "demand": 4,
-      "trend": "stable"
+      "value": 140000000,
+      "demand": 3,
+      "trend": "stable",
+      "trade_low": 130000000,
+      "trade_high": 150000000,
+      "wanted": 146,
+      "offered": 174,
+      "changed_on": "2026-12-11"
     },
     {
       "name": "Topaz Diamond",
       "type": "limited",
-      "value": 10000000,
+      "value": 15000000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 10000000,
+      "trade_high": 15000000,
+      "wanted": 168,
+      "offered": 580,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Ruby Diamond",
       "type": "limited",
-      "value": 80000000,
-      "demand": 4,
-      "trend": "stable"
+      "value": 100000000,
+      "demand": 3,
+      "trend": "stable",
+      "trade_low": 80000000,
+      "trade_high": 100000000,
+      "wanted": 215,
+      "offered": 340,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Torment Pain",
       "type": "limited",
-      "value": 80000000,
+      "value": 90000000,
       "demand": 4,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 71100000,
+      "trade_high": 88900000,
+      "wanted": 436,
+      "offered": 1393,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Sadness Pain",
       "type": "limited",
-      "value": 660000000,
+      "value": 720000000,
       "demand": 6,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 660000000,
+      "trade_high": 720000000,
+      "wanted": 398,
+      "offered": 487,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Frustration Pain",
       "type": "limited",
-      "value": 350000000,
+      "value": 360000000,
       "demand": 5,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 336000000,
+      "trade_high": 373000000,
+      "wanted": 305,
+      "offered": 291,
+      "changed_on": "2026-12-16"
     },
     {
       "name": "Celestial Pain",
       "type": "limited",
-      "value": 1290000000,
-      "demand": 8,
-      "trend": null
+      "value": 880000000,
+      "demand": 7,
+      "trend": "stable",
+      "trade_low": 970000000,
+      "trade_high": 1340000000,
+      "wanted": 720,
+      "offered": 1558,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Requiem Eagle",
       "type": "limited",
-      "value": 190000000,
+      "value": 210000000,
       "demand": 4,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 180000000,
+      "trade_high": 206000000,
+      "wanted": 165,
+      "offered": 289,
+      "changed_on": "2026-12-16"
     },
     {
       "name": "Dough",
       "type": "fruit",
       "value": 30000000,
       "demand": 10,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 30000000,
+      "trade_high": 38600000,
+      "wanted": 6982,
+      "offered": 6159,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Dough",
       "type": "permanent",
-      "value": 2220000000,
-      "demand": null,
-      "trend": "stable"
+      "value": 2370000000,
+      "demand": 7,
+      "trend": "stable",
+      "wanted": 7011,
+      "offered": 6181,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Glacier Eagle",
       "type": "limited",
       "value": 25000000,
       "demand": 2,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 20000000,
+      "trade_high": 28800000,
+      "wanted": 177,
+      "offered": 647,
+      "changed_on": "2026-11-24"
     },
     {
       "name": "Matrix Eagle",
       "type": "limited",
-      "value": 340000000,
+      "value": 450000000,
       "demand": 5,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 329000000,
+      "trade_high": 415000000,
+      "wanted": 70,
+      "offered": 129,
+      "changed_on": "2026-12-19"
     },
     {
       "name": "Azura Bomb",
       "type": "limited",
-      "value": 480000000,
+      "value": 490000000,
       "demand": 4,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 451000000,
+      "trade_high": 480000000,
+      "wanted": 49,
+      "offered": 52,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Thermite Bomb",
       "type": "limited",
       "value": 420000000,
       "demand": 4,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 360000000,
+      "trade_high": 412000000,
+      "wanted": 46,
+      "offered": 70,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Nuclear Bomb",
       "type": "limited",
-      "value": 450000000,
+      "value": 460000000,
       "demand": 4,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 422000000,
+      "trade_high": 480000000,
+      "wanted": 50,
+      "offered": 43,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Red Lightning",
       "type": "limited",
-      "value": 2460000000,
-      "demand": 8,
-      "trend": "underpaid"
+      "value": 2040000000,
+      "demand": 7,
+      "trend": "stable",
+      "trade_low": 1950000000,
+      "trade_high": 2400000000,
+      "wanted": 572,
+      "offered": 341,
+      "changed_on": "2026-12-18"
     },
     {
       "name": "Super Spirit Pain",
       "type": "limited",
-      "value": 4800000000,
-      "demand": 10,
-      "trend": "overpaid"
+      "value": 3300000000,
+      "demand": 8,
+      "trend": "overpaid",
+      "trade_low": 3020000000,
+      "trade_high": 3570000000,
+      "wanted": 265,
+      "offered": 240,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Celebration Bomb",
       "type": "limited",
       "value": 15000000,
       "demand": 2,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 10000000,
+      "trade_high": 20000000,
+      "wanted": 138,
+      "offered": 572,
+      "changed_on": "2026-11-27"
     },
     {
       "name": "Werewolf",
       "type": "limited",
-      "value": 870000000,
-      "demand": 7,
-      "trend": "stable"
+      "value": 1390000000,
+      "demand": 8,
+      "trend": "overpaid",
+      "trade_low": 910000000,
+      "trade_high": 1290000000,
+      "wanted": 3332,
+      "offered": 2981,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Galaxy Empyrean Kitsune",
       "type": "limited",
-      "value": 11130000000,
+      "value": 11970000000,
       "demand": 10,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 9850000000,
+      "trade_high": 11600000000,
+      "wanted": 403,
+      "offered": 327,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "T-Rex",
       "type": "fruit",
       "value": 20000000,
       "demand": 8,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 18500000,
+      "trade_high": 20000000,
+      "wanted": 3147,
+      "offered": 5068,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "T-Rex",
       "type": "permanent",
-      "value": 2160000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 2280000000,
+      "demand": 6,
+      "trend": "underpaid",
+      "wanted": 3156,
+      "offered": 5087,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Ember West Dragon",
       "type": "limited",
-      "value": 8010000000,
+      "value": 8940000000,
       "demand": 10,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 6960000000,
+      "trade_high": 8450000000,
+      "wanted": 356,
+      "offered": 246,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Crimson Empyrean Kitsune",
       "type": "limited",
-      "value": 8880000000,
-      "demand": 10,
-      "trend": "overpaid"
+      "value": 9360000000,
+      "demand": 9,
+      "trend": "overpaid",
+      "trade_low": 7500000000,
+      "trade_high": 8900000000,
+      "wanted": 178,
+      "offered": 214,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Divine Portal",
       "type": "limited",
-      "value": 2400000000,
+      "value": 2280000000,
       "demand": 8,
-      "trend": "overpaid"
+      "trend": "overpaid",
+      "trade_low": 2040000000,
+      "trade_high": 2360000000,
+      "wanted": 1024,
+      "offered": 697,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Fiend Yeti",
       "type": "limited",
-      "value": 1140000000,
-      "demand": 8,
-      "trend": null
+      "value": 1420000000,
+      "demand": 7,
+      "trend": "stable",
+      "trade_low": 1220000000,
+      "trade_high": 1350000000,
+      "wanted": 1681,
+      "offered": 2393,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Gravity",
       "type": "fruit",
       "value": 10000000,
       "demand": 5,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 10000000,
+      "trade_high": 10000000,
+      "wanted": 746,
+      "offered": 3475,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Gravity",
       "type": "permanent",
-      "value": 2100000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 2220000000,
+      "demand": 4,
+      "trend": "underpaid",
+      "wanted": 749,
+      "offered": 3492,
+      "changed_on": "2026-11-28"
     },
     {
       "name": "Arcsteel Magnet",
       "type": "limited",
-      "value": 2990000000,
+      "value": 3570000000,
       "demand": 8,
-      "trend": "fluctuating"
+      "trend": "overpaid",
+      "trade_low": 2880000000,
+      "trade_high": 3380000000,
+      "wanted": 663,
+      "offered": 1133,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Dog Blade",
       "type": "limited",
-      "value": 1290000000,
-      "demand": 6,
-      "trend": "underpaid"
+      "value": 2190000000,
+      "demand": 8,
+      "trend": "overpaid",
+      "trade_low": 1720000000,
+      "trade_high": 2060000000,
+      "wanted": 533,
+      "offered": 1002,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Doghouse (Frame Break)",
       "type": "limited",
-      "value": 11430000000,
-      "demand": 6,
-      "trend": "fluctuating"
+      "value": 13150000000,
+      "demand": 7,
+      "trend": "fluctuating",
+      "trade_low": 10400000000,
+      "trade_high": 11700000000,
+      "wanted": 59,
+      "offered": 42,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Hellfire Gas",
       "type": "limited",
-      "value": 80000000,
-      "demand": 5,
-      "trend": "stable"
+      "value": 340000000,
+      "demand": 8,
+      "trend": "overpaid",
+      "trade_low": 117000000,
+      "trade_high": 255000000,
+      "wanted": 7830,
+      "offered": 15717,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Lime Blade",
       "type": "limited",
       "value": 10000000,
       "demand": 1,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 10000000,
+      "trade_high": 10000000,
+      "wanted": 285,
+      "offered": 604,
+      "changed_on": "2026-11-24"
     },
     {
       "name": "Magnet",
       "type": "fruit",
-      "value": 330000000,
+      "value": 340000000,
       "demand": 8,
-      "trend": null
+      "trend": "stable",
+      "trade_low": 310000000,
+      "trade_high": 340000000,
+      "wanted": 4145,
+      "offered": 5385,
+      "changed_on": "2026-12-11"
     },
     {
       "name": "Magnet",
       "type": "permanent",
-      "value": 3960000000,
-      "demand": null,
-      "trend": "underpaid"
+      "value": 4050000000,
+      "demand": 6,
+      "trend": "underpaid",
+      "wanted": 4145,
+      "offered": 5385,
+      "changed_on": "2026-12-11"
     },
     {
       "name": "Rabid Dog Blade",
       "type": "limited",
-      "value": 20790000000,
+      "value": 25870000000,
       "demand": 7,
-      "trend": "underpaid"
+      "trend": "fluctuating",
+      "trade_low": 13300000000,
+      "trade_high": 20800000000,
+      "wanted": 92,
+      "offered": 82,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Runic Fiend",
       "type": "limited",
-      "value": 2370000000,
-      "demand": 10,
-      "trend": null
+      "value": 2400000000,
+      "demand": 8,
+      "trend": "overpaid",
+      "trade_low": 2160000000,
+      "trade_high": 2470000000,
+      "wanted": 1203,
+      "offered": 706,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Scarlet Ghost",
       "type": "limited",
-      "value": 20000000,
+      "value": 25000000,
       "demand": 2,
-      "trend": "stable"
+      "trend": "stable",
+      "trade_low": 17000000,
+      "trade_high": 22500000,
+      "wanted": 227,
+      "offered": 791,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Starlight Gravity",
       "type": "limited",
-      "value": 300000000,
-      "demand": 7,
-      "trend": "stable"
+      "value": 510000000,
+      "demand": 6,
+      "trend": "underpaid",
+      "trade_low": 340000000,
+      "trade_high": 750000000,
+      "wanted": 4328,
+      "offered": 5590,
+      "changed_on": "2026-12-21"
     },
     {
       "name": "Vibes (Frame Break)",
       "type": "limited",
-      "value": 10560000000,
-      "demand": 6,
-      "trend": "stable"
+      "value": 12990000000,
+      "demand": 7,
+      "trend": "fluctuating",
+      "trade_low": 11300000000,
+      "trade_high": 12100000000,
+      "wanted": 54,
+      "offered": 39,
+      "changed_on": "2026-12-21"
+    }
+  ],
+  "changes": [
+    {
+      "name": "Starlight Gravity",
+      "type": "limited",
+      "old_value": 420000000,
+      "new_value": 570000000,
+      "percent": 36,
+      "when": "18 Dec"
+    },
+    {
+      "name": "Spring",
+      "type": "permanent",
+      "old_value": 30000000,
+      "new_value": 40000000,
+      "percent": 33,
+      "when": "16 Dec"
+    },
+    {
+      "name": "Rabid Dog Blade",
+      "type": "limited",
+      "old_value": 18700000000,
+      "new_value": 21800000000,
+      "percent": 17,
+      "when": "18 Dec"
+    },
+    {
+      "name": "Matrix Eagle",
+      "type": "limited",
+      "old_value": 380000000,
+      "new_value": 440000000,
+      "percent": 16,
+      "when": "18 Dec"
+    },
+    {
+      "name": "Celestial Pain",
+      "type": "limited",
+      "old_value": 960000000,
+      "new_value": 820000000,
+      "percent": -15,
+      "when": "20 Dec"
     }
   ]
 }
