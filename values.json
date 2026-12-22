@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated_at": "2026-12-22T14:52:39Z",
+  "updated_at": "2026-12-22T23:14:14Z",
   "source": "bloxfruitsvalues.com",
   "items": [
     {
@@ -9,10 +9,10 @@
       "value": 3060000000,
       "demand": 8,
       "trend": "stable",
-      "trade_low": 2840000000,
+      "trade_low": 2850000000,
       "trade_high": 3110000000,
-      "wanted": 2381,
-      "offered": 2244,
+      "wanted": 2654,
+      "offered": 2403,
       "changed_on": "2026-12-18"
     },
     {
@@ -21,8 +21,8 @@
       "value": 6120000000,
       "demand": 9,
       "trend": "overpaid",
-      "wanted": 2377,
-      "offered": 2242,
+      "wanted": 2657,
+      "offered": 2405,
       "changed_on": "2026-12-18"
     },
     {
@@ -33,8 +33,8 @@
       "trend": "stable",
       "trade_low": 10000000,
       "trade_high": 10000000,
-      "wanted": 610,
-      "offered": 3500,
+      "wanted": 646,
+      "offered": 3751,
       "changed_on": "2026-11-28"
     },
     {
@@ -43,8 +43,8 @@
       "value": 2280000000,
       "demand": 4,
       "trend": "underpaid",
-      "wanted": 610,
-      "offered": 3509,
+      "wanted": 646,
+      "offered": 3757,
       "changed_on": "2026-11-28"
     },
     {
@@ -55,8 +55,8 @@
       "trend": "stable",
       "trade_low": 10000000,
       "trade_high": 10000000,
-      "wanted": 654,
-      "offered": 2484,
+      "wanted": 696,
+      "offered": 2678,
       "changed_on": "2026-11-28"
     },
     {
@@ -65,8 +65,8 @@
       "value": 2550000000,
       "demand": 4,
       "trend": "underpaid",
-      "wanted": 655,
-      "offered": 2495,
+      "wanted": 697,
+      "offered": 2684,
       "changed_on": "2026-11-28"
     },
     {
@@ -77,8 +77,8 @@
       "trend": "stable",
       "trade_low": 80000000,
       "trade_high": 90000000,
-      "wanted": 3631,
-      "offered": 9876,
+      "wanted": 4035,
+      "offered": 10661,
       "changed_on": "2026-11-28"
     },
     {
@@ -87,20 +87,20 @@
       "value": 4770000000,
       "demand": 7,
       "trend": "underpaid",
-      "wanted": 3631,
-      "offered": 9876,
+      "wanted": 4039,
+      "offered": 10670,
       "changed_on": "2026-11-28"
     },
     {
       "name": "Venom",
       "type": "fruit",
-      "value": 180000000,
+      "value": 200000000,
       "demand": 10,
-      "trend": "overpaid",
-      "trade_low": 91200000,
-      "trade_high": 110000000,
-      "wanted": 7556,
-      "offered": 14713,
+      "trend": "fluctuating",
+      "trade_low": 92900000,
+      "trade_high": 115000000,
+      "wanted": 8567,
+      "offered": 16590,
       "changed_on": "2026-12-22"
     },
     {
@@ -111,8 +111,8 @@
       "trend": "stable",
       "trade_low": 5500000,
       "trade_high": 10000000,
-      "wanted": 350,
-      "offered": 2190,
+      "wanted": 373,
+      "offered": 2346,
       "changed_on": "2026-11-28"
     },
     {
@@ -121,8 +121,8 @@
       "value": 2400000000,
       "demand": 4,
       "trend": "underpaid",
-      "wanted": 350,
-      "offered": 2195,
+      "wanted": 373,
+      "offered": 2346,
       "changed_on": "2026-11-28"
     },
     {
@@ -133,8 +133,8 @@
       "trend": "stable",
       "trade_low": 15400000,
       "trade_high": 20000000,
-      "wanted": 2986,
-      "offered": 6204,
+      "wanted": 3202,
+      "offered": 6709,
       "changed_on": "2026-11-28"
     },
     {
@@ -143,8 +143,8 @@
       "value": 2040000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 2995,
-      "offered": 6219,
+      "wanted": 3192,
+      "offered": 6683,
       "changed_on": "2026-11-28"
     },
     {
@@ -155,8 +155,8 @@
       "trend": "stable",
       "trade_low": 8130000,
       "trade_high": 10000000,
-      "wanted": 546,
-      "offered": 3643,
+      "wanted": 597,
+      "offered": 3910,
       "changed_on": "2026-11-28"
     },
     {
@@ -165,8 +165,8 @@
       "value": 2100000000,
       "demand": 5,
       "trend": "underpaid",
-      "wanted": 550,
-      "offered": 3647,
+      "wanted": 598,
+      "offered": 3916,
       "changed_on": "2026-11-28"
     },
     {
@@ -177,8 +177,8 @@
       "trend": "overpaid",
       "trade_low": 10000000,
       "trade_high": 15000000,
-      "wanted": 3991,
-      "offered": 5411,
+      "wanted": 4329,
+      "offered": 5808,
       "changed_on": "2026-11-28"
     },
     {
@@ -187,8 +187,8 @@
       "value": 1890000000,
       "demand": 8,
       "trend": "overpaid",
-      "wanted": 3997,
-      "offered": 5422,
+      "wanted": 4330,
+      "offered": 5810,
       "changed_on": "2026-11-28"
     },
     {
@@ -199,8 +199,8 @@
       "trend": "overpaid",
       "trade_low": 10000000,
       "trade_high": 15000000,
-      "wanted": 4779,
-      "offered": 5171,
+      "wanted": 5121,
+      "offered": 5578,
       "changed_on": "2026-11-28"
     },
     {
@@ -209,8 +209,8 @@
       "value": 1470000000,
       "demand": 8,
       "trend": "overpaid",
-      "wanted": 4787,
-      "offered": 5180,
+      "wanted": 5124,
+      "offered": 5582,
       "changed_on": "2026-11-28"
     },
     {
@@ -220,9 +220,9 @@
       "demand": 5,
       "trend": "stable",
       "trade_low": 4350000,
-      "trade_high": 6000000,
-      "wanted": 437,
-      "offered": 1401,
+      "trade_high": 6250000,
+      "wanted": 464,
+      "offered": 1493,
       "changed_on": "2026-11-28"
     },
     {
@@ -231,8 +231,8 @@
       "value": 2160000000,
       "demand": 4,
       "trend": "underpaid",
-      "wanted": 438,
-      "offered": 1404,
+      "wanted": 464,
+      "offered": 1493,
       "changed_on": "2026-11-28"
     },
     {
@@ -242,9 +242,9 @@
       "demand": 8,
       "trend": "stable",
       "trade_low": 2360000000,
-      "trade_high": 2550000000,
-      "wanted": 2585,
-      "offered": 1553,
+      "trade_high": 2560000000,
+      "wanted": 2894,
+      "offered": 1652,
       "changed_on": "2026-12-18"
     },
     {
@@ -253,8 +253,8 @@
       "value": 6120000000,
       "demand": 9,
       "trend": "overpaid",
-      "wanted": 2592,
-      "offered": 1554,
+      "wanted": 2898,
+      "offered": 1653,
       "changed_on": "2026-12-18"
     },
     {
@@ -265,8 +265,8 @@
       "trend": "stable",
       "trade_low": 1500000,
       "trade_high": 3630000,
-      "wanted": 59,
-      "offered": 959,
+      "wanted": 63,
+      "offered": 1007,
       "changed_on": "2026-11-28"
     },
     {
@@ -275,8 +275,8 @@
       "value": 1530000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 59,
-      "offered": 960,
+      "wanted": 62,
+      "offered": 1005,
       "changed_on": "2026-11-28"
     },
     {
@@ -287,8 +287,8 @@
       "trend": "stable",
       "trade_low": 1950000,
       "trade_high": 3500000,
-      "wanted": 120,
-      "offered": 984,
+      "wanted": 129,
+      "offered": 1045,
       "changed_on": "2026-11-28"
     },
     {
@@ -297,8 +297,8 @@
       "value": 1890000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 122,
-      "offered": 992,
+      "wanted": 131,
+      "offered": 1046,
       "changed_on": "2026-11-28"
     },
     {
@@ -307,8 +307,8 @@
       "value": 2500000,
       "demand": 4,
       "trend": "stable",
-      "wanted": 93,
-      "offered": 857,
+      "wanted": 101,
+      "offered": 901,
       "changed_on": "2026-11-28"
     },
     {
@@ -317,8 +317,8 @@
       "value": 1770000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 93,
-      "offered": 858,
+      "wanted": 101,
+      "offered": 901,
       "changed_on": "2026-11-28"
     },
     {
@@ -327,8 +327,8 @@
       "value": 1500000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 83,
-      "offered": 549,
+      "wanted": 88,
+      "offered": 580,
       "changed_on": "2026-11-28"
     },
     {
@@ -337,8 +337,8 @@
       "value": 1590000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 83,
-      "offered": 550,
+      "wanted": 88,
+      "offered": 580,
       "changed_on": "2026-11-28"
     },
     {
@@ -349,8 +349,8 @@
       "trend": "stable",
       "trade_low": 1150000,
       "trade_high": 2000000,
-      "wanted": 74,
-      "offered": 507,
+      "wanted": 77,
+      "offered": 541,
       "changed_on": "2026-11-28"
     },
     {
@@ -359,8 +359,8 @@
       "value": 1470000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 74,
-      "offered": 507,
+      "wanted": 77,
+      "offered": 541,
       "changed_on": "2026-11-28"
     },
     {
@@ -369,8 +369,8 @@
       "value": 1000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 96,
-      "offered": 331,
+      "wanted": 104,
+      "offered": 352,
       "changed_on": "2026-11-28"
     },
     {
@@ -379,8 +379,8 @@
       "value": 1200000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 96,
-      "offered": 331,
+      "wanted": 104,
+      "offered": 352,
       "changed_on": "2026-11-28"
     },
     {
@@ -389,8 +389,8 @@
       "value": 1150000,
       "demand": 5,
       "trend": "overpaid",
-      "wanted": 563,
-      "offered": 404,
+      "wanted": 605,
+      "offered": 428,
       "changed_on": "2026-11-28"
     },
     {
@@ -399,8 +399,8 @@
       "value": 960000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 564,
-      "offered": 405,
+      "wanted": 605,
+      "offered": 428,
       "changed_on": "2026-11-28"
     },
     {
@@ -409,8 +409,8 @@
       "value": 800000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 399,
-      "offered": 266,
+      "wanted": 428,
+      "offered": 289,
       "changed_on": "2026-11-28"
     },
     {
@@ -419,8 +419,8 @@
       "value": 780000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 401,
-      "offered": 266,
+      "wanted": 428,
+      "offered": 290,
       "changed_on": "2026-11-28"
     },
     {
@@ -429,8 +429,8 @@
       "value": 800000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 26,
-      "offered": 109,
+      "wanted": 27,
+      "offered": 116,
       "changed_on": "2026-11-28"
     },
     {
@@ -439,8 +439,8 @@
       "value": 885000000,
       "demand": 2,
       "trend": "underpaid",
-      "wanted": 26,
-      "offered": 109,
+      "wanted": 27,
+      "offered": 116,
       "changed_on": "2026-11-28"
     },
     {
@@ -449,8 +449,8 @@
       "value": 700000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 25,
-      "offered": 102,
+      "wanted": 26,
+      "offered": 108,
       "changed_on": "2026-11-28"
     },
     {
@@ -459,8 +459,8 @@
       "value": 825000000,
       "demand": 2,
       "trend": "underpaid",
-      "wanted": 25,
-      "offered": 104,
+      "wanted": 26,
+      "offered": 108,
       "changed_on": "2026-11-28"
     },
     {
@@ -469,10 +469,10 @@
       "value": 510000000,
       "demand": 8,
       "trend": "overpaid",
-      "trade_low": 451000000,
-      "trade_high": 506000000,
-      "wanted": 7203,
-      "offered": 10581,
+      "trade_low": 453000000,
+      "trade_high": 510000000,
+      "wanted": 7814,
+      "offered": 11262,
       "changed_on": "2026-12-18"
     },
     {
@@ -481,8 +481,8 @@
       "value": 4770000000,
       "demand": 9,
       "trend": "overpaid",
-      "wanted": 7203,
-      "offered": 10581,
+      "wanted": 7808,
+      "offered": 11259,
       "changed_on": "2026-12-18"
     },
     {
@@ -491,8 +491,8 @@
       "value": 1000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 43,
-      "offered": 99,
+      "wanted": 46,
+      "offered": 104,
       "changed_on": "2026-11-28"
     },
     {
@@ -501,8 +501,8 @@
       "value": 660000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 43,
-      "offered": 99,
+      "wanted": 46,
+      "offered": 104,
       "changed_on": "2026-11-28"
     },
     {
@@ -511,8 +511,8 @@
       "value": 800000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 75,
-      "offered": 50,
+      "wanted": 77,
+      "offered": 51,
       "changed_on": "2026-11-28"
     },
     {
@@ -521,8 +521,8 @@
       "value": 630000000,
       "demand": 2,
       "trend": "underpaid",
-      "wanted": 75,
-      "offered": 50,
+      "wanted": 77,
+      "offered": 51,
       "changed_on": "2026-11-28"
     },
     {
@@ -531,10 +531,10 @@
       "value": 550000,
       "demand": 2,
       "trend": "stable",
-      "trade_low": 330000000,
+      "trade_low": 340000000,
       "trade_high": 490000000,
-      "wanted": 495,
-      "offered": 221,
+      "wanted": 532,
+      "offered": 235,
       "changed_on": "2026-11-28"
     },
     {
@@ -543,8 +543,8 @@
       "value": 450000000,
       "demand": 6,
       "trend": "stable",
-      "wanted": 495,
-      "offered": 221,
+      "wanted": 533,
+      "offered": 235,
       "changed_on": "2026-11-28"
     },
     {
@@ -553,7 +553,7 @@
       "value": 420000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 75,
+      "wanted": 82,
       "offered": 35,
       "changed_on": "2026-11-28"
     },
@@ -563,7 +563,7 @@
       "value": 510000000,
       "demand": 2,
       "trend": "underpaid",
-      "wanted": 76,
+      "wanted": 82,
       "offered": 35,
       "changed_on": "2026-11-28"
     },
@@ -575,8 +575,8 @@
       "trend": "stable",
       "trade_low": 510000000,
       "trade_high": 640000000,
-      "wanted": 546,
-      "offered": 124,
+      "wanted": 592,
+      "offered": 133,
       "changed_on": "2026-11-28"
     },
     {
@@ -585,8 +585,8 @@
       "value": 600000000,
       "demand": 3,
       "trend": "stable",
-      "wanted": 546,
-      "offered": 124,
+      "wanted": 592,
+      "offered": 133,
       "changed_on": "2026-11-28"
     },
     {
@@ -597,8 +597,8 @@
       "trend": "stable",
       "trade_low": 310000000,
       "trade_high": 370000000,
-      "wanted": 319,
-      "offered": 145,
+      "wanted": 344,
+      "offered": 151,
       "changed_on": "2026-11-28"
     },
     {
@@ -607,8 +607,8 @@
       "value": 330000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 320,
-      "offered": 145,
+      "wanted": 344,
+      "offered": 151,
       "changed_on": "2026-11-28"
     },
     {
@@ -641,8 +641,8 @@
       "trend": "stable",
       "trade_low": 80000000,
       "trade_high": 110000000,
-      "wanted": 69,
-      "offered": 20,
+      "wanted": 70,
+      "offered": 23,
       "changed_on": "2026-11-28"
     },
     {
@@ -651,8 +651,8 @@
       "value": 60000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 69,
-      "offered": 20,
+      "wanted": 70,
+      "offered": 23,
       "changed_on": "2026-11-28"
     },
     {
@@ -663,8 +663,8 @@
       "trend": "stable",
       "trade_low": 48000000,
       "trade_high": 70000000,
-      "wanted": 97,
-      "offered": 24,
+      "wanted": 99,
+      "offered": 25,
       "changed_on": "2026-11-28"
     },
     {
@@ -673,8 +673,8 @@
       "value": 50000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 97,
-      "offered": 24,
+      "wanted": 99,
+      "offered": 25,
       "changed_on": "2026-11-28"
     },
     {
@@ -685,8 +685,8 @@
       "trend": "stable",
       "trade_low": 40000000,
       "trade_high": 50000000,
-      "wanted": 63,
-      "offered": 14,
+      "wanted": 65,
+      "offered": 15,
       "changed_on": "2026-11-28"
     },
     {
@@ -695,8 +695,8 @@
       "value": 40000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 63,
-      "offered": 14,
+      "wanted": 65,
+      "offered": 15,
       "changed_on": "2026-11-28"
     },
     {
@@ -705,10 +705,10 @@
       "value": 70000000,
       "demand": 6,
       "trend": "stable",
-      "trade_low": 66700000,
+      "trade_low": 66500000,
       "trade_high": 80000000,
-      "wanted": 4543,
-      "offered": 3022,
+      "wanted": 5011,
+      "offered": 3272,
       "changed_on": "2026-11-28"
     },
     {
@@ -717,8 +717,8 @@
       "value": 3240000000,
       "demand": 6,
       "trend": "underpaid",
-      "wanted": 4551,
-      "offered": 3023,
+      "wanted": 5021,
+      "offered": 3276,
       "changed_on": "2026-11-28"
     },
     {
@@ -729,8 +729,8 @@
       "trend": "stable",
       "trade_low": 20000000,
       "trade_high": 25000000,
-      "wanted": 100,
-      "offered": 91,
+      "wanted": 106,
+      "offered": 105,
       "changed_on": "2026-11-28"
     },
     {
@@ -739,8 +739,8 @@
       "value": 20000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 100,
-      "offered": 91,
+      "wanted": 106,
+      "offered": 103,
       "changed_on": "2026-11-28"
     },
     {
@@ -751,8 +751,8 @@
       "trend": "stable",
       "trade_low": 18000000,
       "trade_high": 20000000,
-      "wanted": 60,
-      "offered": 31,
+      "wanted": 64,
+      "offered": 35,
       "changed_on": "2026-11-28"
     },
     {
@@ -761,8 +761,8 @@
       "value": 15000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 60,
-      "offered": 31,
+      "wanted": 64,
+      "offered": 35,
       "changed_on": "2026-11-28"
     },
     {
@@ -771,8 +771,8 @@
       "value": 5000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 106,
-      "offered": 228,
+      "wanted": 117,
+      "offered": 252,
       "changed_on": "2026-11-28"
     },
     {
@@ -781,19 +781,19 @@
       "value": 10000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 107,
-      "offered": 229,
+      "wanted": 117,
+      "offered": 252,
       "changed_on": "2026-11-28"
     },
     {
       "name": "Parrot",
       "type": "limited",
-      "value": 8940000000,
+      "value": 9010000000,
       "demand": 4,
       "trend": "stable",
       "wanted": 14,
-      "offered": 9,
-      "changed_on": "2026-12-21"
+      "offered": 12,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Permanent Dragon Token",
@@ -801,8 +801,8 @@
       "value": null,
       "demand": 6,
       "trend": "overpaid",
-      "wanted": 97,
-      "offered": 19,
+      "wanted": 105,
+      "offered": 21,
       "changed_on": "2026-11-13"
     },
     {
@@ -811,7 +811,7 @@
       "value": null,
       "demand": 4,
       "trend": "overpaid",
-      "wanted": 9,
+      "wanted": 10,
       "offered": 4,
       "changed_on": "2026-11-13"
     },
@@ -821,8 +821,8 @@
       "value": null,
       "demand": 10,
       "trend": "overpaid",
-      "wanted": 71,
-      "offered": 43,
+      "wanted": 79,
+      "offered": 47,
       "changed_on": "2026-11-25"
     },
     {
@@ -831,10 +831,10 @@
       "value": 2790000000,
       "demand": 9,
       "trend": "stable",
-      "trade_low": 2510000000,
-      "trade_high": 2930000000,
-      "wanted": 299,
-      "offered": 67,
+      "trade_low": 2560000000,
+      "trade_high": 2950000000,
+      "wanted": 329,
+      "offered": 71,
       "changed_on": "2026-12-18"
     },
     {
@@ -845,8 +845,8 @@
       "trend": "stable",
       "trade_low": 810000000,
       "trade_high": 1010000000,
-      "wanted": 1475,
-      "offered": 245,
+      "wanted": 1636,
+      "offered": 267,
       "changed_on": "2026-12-18"
     },
     {
@@ -857,7 +857,7 @@
       "trend": "stable",
       "trade_low": 1170000000,
       "trade_high": 1430000000,
-      "wanted": 65,
+      "wanted": 72,
       "offered": 35,
       "changed_on": "2026-12-18"
     },
@@ -869,8 +869,8 @@
       "trend": "overpaid",
       "trade_low": 60000000,
       "trade_high": 67500000,
-      "wanted": 6375,
-      "offered": 4715,
+      "wanted": 6955,
+      "offered": 5052,
       "changed_on": "2026-11-28"
     },
     {
@@ -879,8 +879,8 @@
       "value": 2490000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 6375,
-      "offered": 4715,
+      "wanted": 6961,
+      "offered": 5058,
       "changed_on": "2026-11-28"
     },
     {
@@ -891,8 +891,8 @@
       "trend": "stable",
       "trade_low": 490000000,
       "trade_high": 600000000,
-      "wanted": 60,
-      "offered": 28,
+      "wanted": 72,
+      "offered": 30,
       "changed_on": "2026-12-18"
     },
     {
@@ -903,8 +903,8 @@
       "trend": "overpaid",
       "trade_low": 270000000,
       "trade_high": 330000000,
-      "wanted": 3477,
-      "offered": 831,
+      "wanted": 3866,
+      "offered": 908,
       "changed_on": "2026-11-25"
     },
     {
@@ -914,9 +914,9 @@
       "demand": 10,
       "trend": "overpaid",
       "trade_low": 300000000,
-      "trade_high": 358000000,
-      "wanted": 1259,
-      "offered": 554,
+      "trade_high": 356000000,
+      "wanted": 1395,
+      "offered": 593,
       "changed_on": "2026-11-15"
     },
     {
@@ -925,10 +925,10 @@
       "value": 300000000,
       "demand": 10,
       "trend": "overpaid",
-      "trade_low": 300000000,
-      "trade_high": 390000000,
-      "wanted": 1280,
-      "offered": 429,
+      "trade_low": 305000000,
+      "trade_high": 389000000,
+      "wanted": 1434,
+      "offered": 479,
       "changed_on": "2026-11-15"
     },
     {
@@ -939,8 +939,8 @@
       "trend": "overpaid",
       "trade_low": 110000000,
       "trade_high": 210000000,
-      "wanted": 419,
-      "offered": 113,
+      "wanted": 454,
+      "offered": 122,
       "changed_on": "2026-11-15"
     },
     {
@@ -950,9 +950,9 @@
       "demand": 9,
       "trend": "overpaid",
       "trade_low": 180000000,
-      "trade_high": 288000000,
-      "wanted": 916,
-      "offered": 168,
+      "trade_high": 290000000,
+      "wanted": 1008,
+      "offered": 181,
       "changed_on": "2026-11-15"
     },
     {
@@ -960,48 +960,48 @@
       "type": "limited",
       "value": 5860000000,
       "demand": 7,
-      "trend": "overpaid",
-      "trade_low": 5210000000,
+      "trend": "stable",
+      "trade_low": 5230000000,
       "trade_high": 5940000000,
-      "wanted": 288,
-      "offered": 174,
+      "wanted": 309,
+      "offered": 192,
       "changed_on": "2026-12-21"
     },
     {
       "name": "Yellow Lightning",
       "type": "limited",
-      "value": 510000000,
+      "value": 590000000,
       "demand": 10,
       "trend": "overpaid",
-      "trade_low": 168000000,
-      "trade_high": 406000000,
-      "wanted": 6416,
-      "offered": 4945,
-      "changed_on": "2026-12-21"
+      "trade_low": 170000000,
+      "trade_high": 446000000,
+      "wanted": 6785,
+      "offered": 5548,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Green Lightning",
       "type": "limited",
-      "value": 450000000,
+      "value": 490000000,
       "demand": 9,
       "trend": "overpaid",
-      "trade_low": 204000000,
-      "trade_high": 373000000,
-      "wanted": 3364,
-      "offered": 3970,
-      "changed_on": "2026-12-21"
+      "trade_low": 205000000,
+      "trade_high": 375000000,
+      "wanted": 3519,
+      "offered": 4341,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Meme-Meme",
       "type": "limited",
-      "value": 6370000000,
+      "value": 6570000000,
       "demand": 7,
       "trend": "overpaid",
-      "trade_low": 5760000000,
-      "trade_high": 6580000000,
-      "wanted": 93,
-      "offered": 65,
-      "changed_on": "2026-12-21"
+      "trade_low": 5800000000,
+      "trade_high": 6600000000,
+      "wanted": 100,
+      "offered": 69,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Tiger",
@@ -1011,8 +1011,8 @@
       "trend": "stable",
       "trade_low": 74700000,
       "trade_high": 88900000,
-      "wanted": 4953,
-      "offered": 4779,
+      "wanted": 5467,
+      "offered": 5146,
       "changed_on": "2026-11-28"
     },
     {
@@ -1021,8 +1021,8 @@
       "value": 3240000000,
       "demand": 6,
       "trend": "underpaid",
-      "wanted": 4965,
-      "offered": 4786,
+      "wanted": 5467,
+      "offered": 5146,
       "changed_on": "2026-11-28"
     },
     {
@@ -1033,8 +1033,8 @@
       "trend": "stable",
       "trade_low": 160000000,
       "trade_high": 180000000,
-      "wanted": 154,
-      "offered": 244,
+      "wanted": 164,
+      "offered": 266,
       "changed_on": "2026-11-24"
     },
     {
@@ -1045,8 +1045,8 @@
       "trend": "stable",
       "trade_low": 130000000,
       "trade_high": 150000000,
-      "wanted": 146,
-      "offered": 174,
+      "wanted": 156,
+      "offered": 180,
       "changed_on": "2026-12-11"
     },
     {
@@ -1057,8 +1057,8 @@
       "trend": "stable",
       "trade_low": 10000000,
       "trade_high": 15000000,
-      "wanted": 168,
-      "offered": 580,
+      "wanted": 185,
+      "offered": 637,
       "changed_on": "2026-12-21"
     },
     {
@@ -1069,8 +1069,8 @@
       "trend": "stable",
       "trade_low": 80000000,
       "trade_high": 100000000,
-      "wanted": 215,
-      "offered": 340,
+      "wanted": 232,
+      "offered": 361,
       "changed_on": "2026-12-18"
     },
     {
@@ -1081,8 +1081,8 @@
       "trend": "stable",
       "trade_low": 71100000,
       "trade_high": 88900000,
-      "wanted": 436,
-      "offered": 1393,
+      "wanted": 476,
+      "offered": 1502,
       "changed_on": "2026-12-21"
     },
     {
@@ -1093,8 +1093,8 @@
       "trend": "stable",
       "trade_low": 660000000,
       "trade_high": 720000000,
-      "wanted": 398,
-      "offered": 487,
+      "wanted": 425,
+      "offered": 517,
       "changed_on": "2026-12-18"
     },
     {
@@ -1103,10 +1103,10 @@
       "value": 360000000,
       "demand": 5,
       "trend": "stable",
-      "trade_low": 336000000,
+      "trade_low": 340000000,
       "trade_high": 373000000,
-      "wanted": 305,
-      "offered": 291,
+      "wanted": 329,
+      "offered": 314,
       "changed_on": "2026-12-16"
     },
     {
@@ -1115,10 +1115,10 @@
       "value": 880000000,
       "demand": 7,
       "trend": "stable",
-      "trade_low": 970000000,
-      "trade_high": 1340000000,
-      "wanted": 720,
-      "offered": 1558,
+      "trade_low": 960000000,
+      "trade_high": 1330000000,
+      "wanted": 804,
+      "offered": 1620,
       "changed_on": "2026-12-21"
     },
     {
@@ -1129,8 +1129,8 @@
       "trend": "stable",
       "trade_low": 180000000,
       "trade_high": 206000000,
-      "wanted": 165,
-      "offered": 289,
+      "wanted": 180,
+      "offered": 306,
       "changed_on": "2026-12-16"
     },
     {
@@ -1141,8 +1141,8 @@
       "trend": "overpaid",
       "trade_low": 30000000,
       "trade_high": 38600000,
-      "wanted": 6982,
-      "offered": 6159,
+      "wanted": 7514,
+      "offered": 6656,
       "changed_on": "2026-11-28"
     },
     {
@@ -1151,8 +1151,8 @@
       "value": 2370000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 7011,
-      "offered": 6181,
+      "wanted": 7519,
+      "offered": 6665,
       "changed_on": "2026-11-28"
     },
     {
@@ -1162,9 +1162,9 @@
       "demand": 2,
       "trend": "stable",
       "trade_low": 20000000,
-      "trade_high": 28800000,
-      "wanted": 177,
-      "offered": 647,
+      "trade_high": 28600000,
+      "wanted": 186,
+      "offered": 695,
       "changed_on": "2026-11-24"
     },
     {
@@ -1173,10 +1173,10 @@
       "value": 450000000,
       "demand": 5,
       "trend": "stable",
-      "trade_low": 329000000,
-      "trade_high": 415000000,
-      "wanted": 70,
-      "offered": 129,
+      "trade_low": 330000000,
+      "trade_high": 420000000,
+      "wanted": 73,
+      "offered": 136,
       "changed_on": "2026-12-19"
     },
     {
@@ -1185,10 +1185,10 @@
       "value": 490000000,
       "demand": 4,
       "trend": "stable",
-      "trade_low": 451000000,
+      "trade_low": 450000000,
       "trade_high": 480000000,
-      "wanted": 49,
-      "offered": 52,
+      "wanted": 58,
+      "offered": 57,
       "changed_on": "2026-12-18"
     },
     {
@@ -1199,8 +1199,8 @@
       "trend": "stable",
       "trade_low": 360000000,
       "trade_high": 412000000,
-      "wanted": 46,
-      "offered": 70,
+      "wanted": 53,
+      "offered": 72,
       "changed_on": "2026-12-18"
     },
     {
@@ -1209,35 +1209,35 @@
       "value": 460000000,
       "demand": 4,
       "trend": "stable",
-      "trade_low": 422000000,
+      "trade_low": 425000000,
       "trade_high": 480000000,
-      "wanted": 50,
-      "offered": 43,
+      "wanted": 59,
+      "offered": 45,
       "changed_on": "2026-12-18"
     },
     {
       "name": "Red Lightning",
       "type": "limited",
-      "value": 2040000000,
+      "value": 2070000000,
       "demand": 7,
       "trend": "stable",
-      "trade_low": 1950000000,
-      "trade_high": 2400000000,
-      "wanted": 572,
-      "offered": 341,
-      "changed_on": "2026-12-18"
+      "trade_low": 1960000000,
+      "trade_high": 2370000000,
+      "wanted": 638,
+      "offered": 368,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Super Spirit Pain",
       "type": "limited",
-      "value": 3300000000,
+      "value": 3390000000,
       "demand": 8,
       "trend": "overpaid",
       "trade_low": 3020000000,
       "trade_high": 3570000000,
-      "wanted": 265,
-      "offered": 240,
-      "changed_on": "2026-12-21"
+      "wanted": 286,
+      "offered": 250,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Celebration Bomb",
@@ -1247,33 +1247,33 @@
       "trend": "stable",
       "trade_low": 10000000,
       "trade_high": 20000000,
-      "wanted": 138,
-      "offered": 572,
+      "wanted": 148,
+      "offered": 616,
       "changed_on": "2026-11-27"
     },
     {
       "name": "Werewolf",
       "type": "limited",
-      "value": 1390000000,
-      "demand": 8,
+      "value": 1420000000,
+      "demand": 7,
       "trend": "overpaid",
-      "trade_low": 910000000,
-      "trade_high": 1290000000,
-      "wanted": 3332,
-      "offered": 2981,
-      "changed_on": "2026-12-21"
+      "trade_low": 923000000,
+      "trade_high": 1320000000,
+      "wanted": 3542,
+      "offered": 3234,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Galaxy Empyrean Kitsune",
       "type": "limited",
-      "value": 11970000000,
+      "value": 12150000000,
       "demand": 10,
       "trend": "overpaid",
       "trade_low": 9850000000,
       "trade_high": 11600000000,
-      "wanted": 403,
-      "offered": 327,
-      "changed_on": "2026-12-21"
+      "wanted": 429,
+      "offered": 354,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "T-Rex",
@@ -1283,8 +1283,8 @@
       "trend": "stable",
       "trade_low": 18500000,
       "trade_high": 20000000,
-      "wanted": 3147,
-      "offered": 5068,
+      "wanted": 3362,
+      "offered": 5452,
       "changed_on": "2026-11-28"
     },
     {
@@ -1293,45 +1293,45 @@
       "value": 2280000000,
       "demand": 6,
       "trend": "underpaid",
-      "wanted": 3156,
-      "offered": 5087,
+      "wanted": 3365,
+      "offered": 5461,
       "changed_on": "2026-11-28"
     },
     {
       "name": "Ember West Dragon",
       "type": "limited",
-      "value": 8940000000,
-      "demand": 10,
+      "value": 9010000000,
+      "demand": 9,
       "trend": "overpaid",
-      "trade_low": 6960000000,
-      "trade_high": 8450000000,
-      "wanted": 356,
-      "offered": 246,
-      "changed_on": "2026-12-21"
+      "trade_low": 6990000000,
+      "trade_high": 8540000000,
+      "wanted": 379,
+      "offered": 262,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Crimson Empyrean Kitsune",
       "type": "limited",
-      "value": 9360000000,
+      "value": 9460000000,
       "demand": 9,
       "trend": "overpaid",
       "trade_low": 7500000000,
       "trade_high": 8900000000,
-      "wanted": 178,
-      "offered": 214,
-      "changed_on": "2026-12-21"
+      "wanted": 194,
+      "offered": 233,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Divine Portal",
       "type": "limited",
-      "value": 2280000000,
+      "value": 2310000000,
       "demand": 8,
       "trend": "overpaid",
       "trade_low": 2040000000,
-      "trade_high": 2360000000,
-      "wanted": 1024,
-      "offered": 697,
-      "changed_on": "2026-12-21"
+      "trade_high": 2370000000,
+      "wanted": 1151,
+      "offered": 749,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Fiend Yeti",
@@ -1339,10 +1339,10 @@
       "value": 1420000000,
       "demand": 7,
       "trend": "stable",
-      "trade_low": 1220000000,
-      "trade_high": 1350000000,
-      "wanted": 1681,
-      "offered": 2393,
+      "trade_low": 1230000000,
+      "trade_high": 1360000000,
+      "wanted": 1828,
+      "offered": 2557,
       "changed_on": "2026-12-21"
     },
     {
@@ -1353,8 +1353,8 @@
       "trend": "stable",
       "trade_low": 10000000,
       "trade_high": 10000000,
-      "wanted": 746,
-      "offered": 3475,
+      "wanted": 788,
+      "offered": 3754,
       "changed_on": "2026-11-28"
     },
     {
@@ -1363,45 +1363,45 @@
       "value": 2220000000,
       "demand": 4,
       "trend": "underpaid",
-      "wanted": 749,
-      "offered": 3492,
+      "wanted": 788,
+      "offered": 3754,
       "changed_on": "2026-11-28"
     },
     {
       "name": "Arcsteel Magnet",
       "type": "limited",
-      "value": 3570000000,
+      "value": 3630000000,
       "demand": 8,
       "trend": "overpaid",
-      "trade_low": 2880000000,
-      "trade_high": 3380000000,
-      "wanted": 663,
-      "offered": 1133,
-      "changed_on": "2026-12-21"
+      "trade_low": 2900000000,
+      "trade_high": 3430000000,
+      "wanted": 721,
+      "offered": 1204,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Dog Blade",
       "type": "limited",
-      "value": 2190000000,
+      "value": 2160000000,
       "demand": 8,
       "trend": "overpaid",
       "trade_low": 1720000000,
-      "trade_high": 2060000000,
-      "wanted": 533,
-      "offered": 1002,
-      "changed_on": "2026-12-21"
+      "trade_high": 2070000000,
+      "wanted": 564,
+      "offered": 1084,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Doghouse (Frame Break)",
       "type": "limited",
-      "value": 13150000000,
+      "value": 13360000000,
       "demand": 7,
       "trend": "fluctuating",
       "trade_low": 10400000000,
       "trade_high": 11700000000,
-      "wanted": 59,
-      "offered": 42,
-      "changed_on": "2026-12-21"
+      "wanted": 61,
+      "offered": 46,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Hellfire Gas",
@@ -1409,22 +1409,22 @@
       "value": 340000000,
       "demand": 8,
       "trend": "overpaid",
-      "trade_low": 117000000,
-      "trade_high": 255000000,
-      "wanted": 7830,
-      "offered": 15717,
+      "trade_low": 120000000,
+      "trade_high": 270000000,
+      "wanted": 8240,
+      "offered": 17540,
       "changed_on": "2026-12-21"
     },
     {
       "name": "Lime Blade",
       "type": "limited",
       "value": 10000000,
-      "demand": 1,
+      "demand": 2,
       "trend": "stable",
       "trade_low": 10000000,
-      "trade_high": 10000000,
-      "wanted": 285,
-      "offered": 604,
+      "trade_high": 10300000,
+      "wanted": 313,
+      "offered": 650,
       "changed_on": "2026-11-24"
     },
     {
@@ -1435,8 +1435,8 @@
       "trend": "stable",
       "trade_low": 310000000,
       "trade_high": 340000000,
-      "wanted": 4145,
-      "offered": 5385,
+      "wanted": 4459,
+      "offered": 5696,
       "changed_on": "2026-12-11"
     },
     {
@@ -1445,33 +1445,33 @@
       "value": 4050000000,
       "demand": 6,
       "trend": "underpaid",
-      "wanted": 4145,
-      "offered": 5385,
+      "wanted": 4460,
+      "offered": 5703,
       "changed_on": "2026-12-11"
     },
     {
       "name": "Rabid Dog Blade",
       "type": "limited",
-      "value": 25870000000,
+      "value": 26370000000,
       "demand": 7,
       "trend": "fluctuating",
       "trade_low": 13300000000,
       "trade_high": 20800000000,
-      "wanted": 92,
-      "offered": 82,
-      "changed_on": "2026-12-21"
+      "wanted": 100,
+      "offered": 92,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Runic Fiend",
       "type": "limited",
-      "value": 2400000000,
+      "value": 2430000000,
       "demand": 8,
       "trend": "overpaid",
       "trade_low": 2160000000,
       "trade_high": 2470000000,
-      "wanted": 1203,
-      "offered": 706,
-      "changed_on": "2026-12-21"
+      "wanted": 1307,
+      "offered": 751,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Scarlet Ghost",
@@ -1479,35 +1479,35 @@
       "value": 25000000,
       "demand": 2,
       "trend": "stable",
-      "trade_low": 17000000,
+      "trade_low": 17100000,
       "trade_high": 22500000,
-      "wanted": 227,
-      "offered": 791,
+      "wanted": 244,
+      "offered": 871,
       "changed_on": "2026-12-21"
     },
     {
       "name": "Starlight Gravity",
       "type": "limited",
-      "value": 510000000,
+      "value": 450000000,
       "demand": 6,
       "trend": "underpaid",
       "trade_low": 340000000,
       "trade_high": 750000000,
-      "wanted": 4328,
-      "offered": 5590,
-      "changed_on": "2026-12-21"
+      "wanted": 4422,
+      "offered": 5862,
+      "changed_on": "2026-12-22"
     },
     {
       "name": "Vibes (Frame Break)",
       "type": "limited",
-      "value": 12990000000,
+      "value": 13170000000,
       "demand": 7,
       "trend": "fluctuating",
       "trade_low": 11300000000,
-      "trade_high": 12100000000,
-      "wanted": 54,
-      "offered": 39,
-      "changed_on": "2026-12-21"
+      "trade_high": 13400000000,
+      "wanted": 55,
+      "offered": 44,
+      "changed_on": "2026-12-22"
     }
   ],
   "changes": [
