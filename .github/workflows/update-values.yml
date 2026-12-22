@@ -1,0 +1,64 @@
+name: Mise à jour des valeurs
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-values
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Récupérer les valeurs
+        run: python3 fetch-values.py values.new.json
+
+      - name: Publier si les données ont changé
+        run: |
+          python3 - <<'PY'
+          import json, os, shutil
+
+          def fingerprint(path):
+              with open(path, encoding="utf-8") as f:
+                  d = json.load(f)
+              items = sorted(
+                  (json.dumps(it, sort_keys=True, ensure_ascii=False) for it in d.get("items", []))
+              )
+              changes = d.get("changes", [])
+              return json.dumps({"items": items, "changes": changes}, sort_keys=True, ensure_ascii=False)
+
+          changed = (not os.path.exists("values.json")) or (fingerprint("values.json") != fingerprint("values.new.json"))
+          if changed:
+              shutil.move("values.new.json", "values.json")
+              with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                  out.write("changed=true\n")
+              print("Changements détectés : values.json mis à jour.")
+          else:
+              os.remove("values.new.json")
+              with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                  out.write("changed=false\n")
+              print("Aucun changement : rien à publier.")
+          PY
+        id: diff
+
+      - name: Commit et push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add values.json
+          NOW=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
+          git commit -m "Valeurs du $NOW"
+          git push
