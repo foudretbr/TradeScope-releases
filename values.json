@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated_at": "2026-12-25T23:01:26Z",
+  "updated_at": "2026-12-26T06:05:16Z",
   "source": "bloxfruitsvalues.com",
   "items": [
     {
@@ -9,8 +9,8 @@
       "value": 3060000000,
       "demand": 8,
       "trend": "stable",
-      "wanted": 5570,
-      "offered": 3126,
+      "wanted": 5794,
+      "offered": 3023,
       "changed_on": "2026-12-18"
     },
     {
@@ -19,8 +19,8 @@
       "value": 6120000000,
       "demand": 9,
       "trend": "overpaid",
-      "wanted": 5580,
-      "offered": 3128,
+      "wanted": 5794,
+      "offered": 3023,
       "changed_on": "2026-12-18"
     },
     {
@@ -29,8 +29,8 @@
       "value": 10000000,
       "demand": 5,
       "trend": "stable",
-      "wanted": 811,
-      "offered": 4581,
+      "wanted": 781,
+      "offered": 4326,
       "changed_on": "2026-11-28"
     },
     {
@@ -39,8 +39,8 @@
       "value": 2280000000,
       "demand": 4,
       "trend": "underpaid",
-      "wanted": 811,
-      "offered": 4584,
+      "wanted": 781,
+      "offered": 4326,
       "changed_on": "2026-11-28"
     },
     {
@@ -49,8 +49,8 @@
       "value": 10000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 884,
-      "offered": 3381,
+      "wanted": 857,
+      "offered": 3253,
       "changed_on": "2026-11-28"
     },
     {
@@ -59,8 +59,8 @@
       "value": 2550000000,
       "demand": 4,
       "trend": "underpaid",
-      "wanted": 888,
-      "offered": 3384,
+      "wanted": 857,
+      "offered": 3253,
       "changed_on": "2026-11-28"
     },
     {
@@ -69,8 +69,8 @@
       "value": 90000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 7037,
-      "offered": 13722,
+      "wanted": 7055,
+      "offered": 13221,
       "changed_on": "2026-11-28"
     },
     {
@@ -79,8 +79,8 @@
       "value": 4770000000,
       "demand": 7,
       "trend": "underpaid",
-      "wanted": 7037,
-      "offered": 13722,
+      "wanted": 7055,
+      "offered": 13221,
       "changed_on": "2026-11-28"
     },
     {
@@ -89,8 +89,8 @@
       "value": 140000000,
       "demand": 6,
       "trend": "underpaid",
-      "wanted": 14134,
-      "offered": 35158,
+      "wanted": 14205,
+      "offered": 35491,
       "changed_on": "2026-12-25"
     },
     {
@@ -99,8 +99,8 @@
       "value": 4050000000,
       "demand": 10,
       "trend": "overpaid",
-      "wanted": 14156,
-      "offered": 35214,
+      "wanted": 14205,
+      "offered": 35491,
       "changed_on": "2026-12-25"
     },
     {
@@ -109,8 +109,8 @@
       "value": 6500000,
       "demand": 5,
       "trend": "stable",
-      "wanted": 504,
-      "offered": 2854,
+      "wanted": 487,
+      "offered": 2697,
       "changed_on": "2026-11-28"
     },
     {
@@ -119,8 +119,8 @@
       "value": 2400000000,
       "demand": 4,
       "trend": "underpaid",
-      "wanted": 504,
-      "offered": 2851,
+      "wanted": 487,
+      "offered": 2697,
       "changed_on": "2026-11-28"
     },
     {
@@ -129,8 +129,8 @@
       "value": 20000000,
       "demand": 6,
       "trend": "stable",
-      "wanted": 4185,
-      "offered": 8939,
+      "wanted": 3998,
+      "offered": 8800,
       "changed_on": "2026-11-28"
     },
     {
@@ -139,8 +139,8 @@
       "value": 2040000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 4185,
-      "offered": 8939,
+      "wanted": 3998,
+      "offered": 8800,
       "changed_on": "2026-11-28"
     },
     {
@@ -149,8 +149,8 @@
       "value": 10000000,
       "demand": 5,
       "trend": "stable",
-      "wanted": 742,
-      "offered": 4767,
+      "wanted": 725,
+      "offered": 4624,
       "changed_on": "2026-11-28"
     },
     {
@@ -159,8 +159,8 @@
       "value": 2100000000,
       "demand": 5,
       "trend": "underpaid",
-      "wanted": 744,
-      "offered": 4771,
+      "wanted": 725,
+      "offered": 4624,
       "changed_on": "2026-11-28"
     },
     {
@@ -169,8 +169,8 @@
       "value": 10000000,
       "demand": 10,
       "trend": "overpaid",
-      "wanted": 5825,
-      "offered": 7485,
+      "wanted": 5647,
+      "offered": 7306,
       "changed_on": "2026-11-28"
     },
     {
@@ -179,8 +179,8 @@
       "value": 1890000000,
       "demand": 8,
       "trend": "overpaid",
-      "wanted": 5836,
-      "offered": 7497,
+      "wanted": 5647,
+      "offered": 7306,
       "changed_on": "2026-11-28"
     },
     {
@@ -189,8 +189,8 @@
       "value": 10000000,
       "demand": 10,
       "trend": "overpaid",
-      "wanted": 6567,
-      "offered": 7612,
+      "wanted": 6191,
+      "offered": 7534,
       "changed_on": "2026-11-28"
     },
     {
@@ -199,8 +199,8 @@
       "value": 1470000000,
       "demand": 8,
       "trend": "overpaid",
-      "wanted": 6573,
-      "offered": 7620,
+      "wanted": 6191,
+      "offered": 7534,
       "changed_on": "2026-11-28"
     },
     {
@@ -209,8 +209,8 @@
       "value": 5000000,
       "demand": 5,
       "trend": "stable",
-      "wanted": 552,
-      "offered": 1915,
+      "wanted": 517,
+      "offered": 1860,
       "changed_on": "2026-11-28"
     },
     {
@@ -219,8 +219,8 @@
       "value": 2160000000,
       "demand": 4,
       "trend": "underpaid",
-      "wanted": 552,
-      "offered": 1915,
+      "wanted": 517,
+      "offered": 1860,
       "changed_on": "2026-11-28"
     },
     {
@@ -229,8 +229,8 @@
       "value": 2550000000,
       "demand": 8,
       "trend": "stable",
-      "wanted": 5577,
-      "offered": 1985,
+      "wanted": 5689,
+      "offered": 1886,
       "changed_on": "2026-12-18"
     },
     {
@@ -239,8 +239,8 @@
       "value": 6120000000,
       "demand": 9,
       "trend": "overpaid",
-      "wanted": 5584,
-      "offered": 1987,
+      "wanted": 5689,
+      "offered": 1886,
       "changed_on": "2026-12-18"
     },
     {
@@ -249,8 +249,8 @@
       "value": 2000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 95,
-      "offered": 1249,
+      "wanted": 94,
+      "offered": 1178,
       "changed_on": "2026-11-28"
     },
     {
@@ -259,8 +259,8 @@
       "value": 1530000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 95,
-      "offered": 1249,
+      "wanted": 94,
+      "offered": 1178,
       "changed_on": "2026-11-28"
     },
     {
@@ -269,8 +269,8 @@
       "value": 2750000,
       "demand": 3,
       "trend": "stable",
-      "wanted": 162,
-      "offered": 1260,
+      "wanted": 153,
+      "offered": 1170,
       "changed_on": "2026-11-28"
     },
     {
@@ -279,8 +279,8 @@
       "value": 1890000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 162,
-      "offered": 1261,
+      "wanted": 153,
+      "offered": 1170,
       "changed_on": "2026-11-28"
     },
     {
@@ -289,8 +289,8 @@
       "value": 2500000,
       "demand": 4,
       "trend": "stable",
-      "wanted": 141,
-      "offered": 1120,
+      "wanted": 131,
+      "offered": 1054,
       "changed_on": "2026-11-28"
     },
     {
@@ -299,8 +299,8 @@
       "value": 1770000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 141,
-      "offered": 1121,
+      "wanted": 131,
+      "offered": 1054,
       "changed_on": "2026-11-28"
     },
     {
@@ -309,8 +309,8 @@
       "value": 1500000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 104,
-      "offered": 725,
+      "wanted": 96,
+      "offered": 682,
       "changed_on": "2026-11-28"
     },
     {
@@ -319,8 +319,8 @@
       "value": 1590000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 104,
-      "offered": 726,
+      "wanted": 96,
+      "offered": 682,
       "changed_on": "2026-11-28"
     },
     {
@@ -329,8 +329,8 @@
       "value": 1500000,
       "demand": 3,
       "trend": "stable",
-      "wanted": 101,
-      "offered": 638,
+      "wanted": 100,
+      "offered": 588,
       "changed_on": "2026-11-28"
     },
     {
@@ -339,8 +339,8 @@
       "value": 1470000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 101,
-      "offered": 638,
+      "wanted": 100,
+      "offered": 588,
       "changed_on": "2026-11-28"
     },
     {
@@ -349,8 +349,8 @@
       "value": 1000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 145,
-      "offered": 446,
+      "wanted": 143,
+      "offered": 430,
       "changed_on": "2026-11-28"
     },
     {
@@ -359,8 +359,8 @@
       "value": 1200000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 145,
-      "offered": 447,
+      "wanted": 143,
+      "offered": 430,
       "changed_on": "2026-11-28"
     },
     {
@@ -369,8 +369,8 @@
       "value": 1150000,
       "demand": 5,
       "trend": "overpaid",
-      "wanted": 923,
-      "offered": 611,
+      "wanted": 880,
+      "offered": 578,
       "changed_on": "2026-11-28"
     },
     {
@@ -379,8 +379,8 @@
       "value": 960000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 923,
-      "offered": 611,
+      "wanted": 880,
+      "offered": 578,
       "changed_on": "2026-11-28"
     },
     {
@@ -389,8 +389,8 @@
       "value": 800000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 615,
-      "offered": 400,
+      "wanted": 607,
+      "offered": 385,
       "changed_on": "2026-11-28"
     },
     {
@@ -399,8 +399,8 @@
       "value": 780000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 615,
-      "offered": 402,
+      "wanted": 607,
+      "offered": 385,
       "changed_on": "2026-11-28"
     },
     {
@@ -409,8 +409,8 @@
       "value": 800000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 34,
-      "offered": 153,
+      "wanted": 28,
+      "offered": 144,
       "changed_on": "2026-11-28"
     },
     {
@@ -419,8 +419,8 @@
       "value": 885000000,
       "demand": 2,
       "trend": "underpaid",
-      "wanted": 34,
-      "offered": 153,
+      "wanted": 28,
+      "offered": 144,
       "changed_on": "2026-11-28"
     },
     {
@@ -429,8 +429,8 @@
       "value": 700000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 36,
-      "offered": 128,
+      "wanted": 33,
+      "offered": 114,
       "changed_on": "2026-11-28"
     },
     {
@@ -439,8 +439,8 @@
       "value": 825000000,
       "demand": 2,
       "trend": "underpaid",
-      "wanted": 36,
-      "offered": 130,
+      "wanted": 33,
+      "offered": 114,
       "changed_on": "2026-11-28"
     },
     {
@@ -449,8 +449,8 @@
       "value": 510000000,
       "demand": 10,
       "trend": "overpaid",
-      "wanted": 15416,
-      "offered": 13867,
+      "wanted": 15656,
+      "offered": 13207,
       "changed_on": "2026-12-18"
     },
     {
@@ -459,8 +459,8 @@
       "value": 4770000000,
       "demand": 9,
       "trend": "overpaid",
-      "wanted": 15432,
-      "offered": 13881,
+      "wanted": 15656,
+      "offered": 13207,
       "changed_on": "2026-12-18"
     },
     {
@@ -469,8 +469,8 @@
       "value": 1000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 59,
-      "offered": 140,
+      "wanted": 54,
+      "offered": 133,
       "changed_on": "2026-11-28"
     },
     {
@@ -479,8 +479,8 @@
       "value": 660000000,
       "demand": 3,
       "trend": "underpaid",
-      "wanted": 59,
-      "offered": 140,
+      "wanted": 54,
+      "offered": 133,
       "changed_on": "2026-11-28"
     },
     {
@@ -490,7 +490,7 @@
       "demand": 2,
       "trend": "stable",
       "wanted": 122,
-      "offered": 63,
+      "offered": 57,
       "changed_on": "2026-11-28"
     },
     {
@@ -500,7 +500,7 @@
       "demand": 2,
       "trend": "underpaid",
       "wanted": 122,
-      "offered": 63,
+      "offered": 57,
       "changed_on": "2026-11-28"
     },
     {
@@ -509,8 +509,8 @@
       "value": 550000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 739,
-      "offered": 301,
+      "wanted": 735,
+      "offered": 288,
       "changed_on": "2026-11-28"
     },
     {
@@ -519,8 +519,8 @@
       "value": 450000000,
       "demand": 6,
       "trend": "stable",
-      "wanted": 740,
-      "offered": 301,
+      "wanted": 735,
+      "offered": 288,
       "changed_on": "2026-11-28"
     },
     {
@@ -529,8 +529,8 @@
       "value": 420000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 120,
-      "offered": 44,
+      "wanted": 113,
+      "offered": 38,
       "changed_on": "2026-11-28"
     },
     {
@@ -539,8 +539,8 @@
       "value": 510000000,
       "demand": 2,
       "trend": "underpaid",
-      "wanted": 120,
-      "offered": 44,
+      "wanted": 113,
+      "offered": 38,
       "changed_on": "2026-11-28"
     },
     {
@@ -549,8 +549,8 @@
       "value": 400000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 757,
-      "offered": 173,
+      "wanted": 739,
+      "offered": 157,
       "changed_on": "2026-11-28"
     },
     {
@@ -559,8 +559,8 @@
       "value": 600000000,
       "demand": 3,
       "trend": "stable",
-      "wanted": 757,
-      "offered": 173,
+      "wanted": 739,
+      "offered": 157,
       "changed_on": "2026-11-28"
     },
     {
@@ -569,8 +569,8 @@
       "value": 250000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 370,
-      "offered": 189,
+      "wanted": 342,
+      "offered": 179,
       "changed_on": "2026-11-28"
     },
     {
@@ -579,8 +579,8 @@
       "value": 330000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 370,
-      "offered": 189,
+      "wanted": 342,
+      "offered": 179,
       "changed_on": "2026-11-28"
     },
     {
@@ -589,8 +589,8 @@
       "value": 180000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 50,
-      "offered": 25,
+      "wanted": 42,
+      "offered": 20,
       "changed_on": "2026-11-28"
     },
     {
@@ -599,8 +599,8 @@
       "value": 120000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 50,
-      "offered": 25,
+      "wanted": 42,
+      "offered": 20,
       "changed_on": "2026-11-28"
     },
     {
@@ -609,7 +609,7 @@
       "value": 100000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 69,
+      "wanted": 59,
       "offered": 21,
       "changed_on": "2026-11-28"
     },
@@ -619,7 +619,7 @@
       "value": 60000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 69,
+      "wanted": 59,
       "offered": 21,
       "changed_on": "2026-11-28"
     },
@@ -629,8 +629,8 @@
       "value": 80000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 117,
-      "offered": 22,
+      "wanted": 104,
+      "offered": 20,
       "changed_on": "2026-11-28"
     },
     {
@@ -639,8 +639,8 @@
       "value": 50000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 117,
-      "offered": 22,
+      "wanted": 104,
+      "offered": 20,
       "changed_on": "2026-11-28"
     },
     {
@@ -649,8 +649,8 @@
       "value": 60000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 71,
-      "offered": 19,
+      "wanted": 57,
+      "offered": 20,
       "changed_on": "2026-11-28"
     },
     {
@@ -659,8 +659,8 @@
       "value": 40000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 71,
-      "offered": 19,
+      "wanted": 57,
+      "offered": 20,
       "changed_on": "2026-11-28"
     },
     {
@@ -669,8 +669,8 @@
       "value": 70000000,
       "demand": 6,
       "trend": "stable",
-      "wanted": 7948,
-      "offered": 4425,
+      "wanted": 7909,
+      "offered": 4347,
       "changed_on": "2026-11-28"
     },
     {
@@ -679,8 +679,8 @@
       "value": 3240000000,
       "demand": 6,
       "trend": "underpaid",
-      "wanted": 7948,
-      "offered": 4425,
+      "wanted": 7909,
+      "offered": 4347,
       "changed_on": "2026-11-28"
     },
     {
@@ -689,8 +689,8 @@
       "value": 50000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 122,
-      "offered": 122,
+      "wanted": 115,
+      "offered": 113,
       "changed_on": "2026-11-28"
     },
     {
@@ -699,8 +699,8 @@
       "value": 20000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 122,
-      "offered": 122,
+      "wanted": 115,
+      "offered": 113,
       "changed_on": "2026-11-28"
     },
     {
@@ -709,8 +709,8 @@
       "value": 7500,
       "demand": 1,
       "trend": "stable",
-      "wanted": 66,
-      "offered": 42,
+      "wanted": 60,
+      "offered": 38,
       "changed_on": "2026-11-28"
     },
     {
@@ -719,8 +719,8 @@
       "value": 15000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 66,
-      "offered": 42,
+      "wanted": 60,
+      "offered": 38,
       "changed_on": "2026-11-28"
     },
     {
@@ -729,8 +729,8 @@
       "value": 5000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 159,
-      "offered": 302,
+      "wanted": 154,
+      "offered": 283,
       "changed_on": "2026-11-28"
     },
     {
@@ -739,8 +739,8 @@
       "value": 10000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 159,
-      "offered": 302,
+      "wanted": 154,
+      "offered": 283,
       "changed_on": "2026-11-28"
     },
     {
@@ -749,8 +749,8 @@
       "value": 8340000000,
       "demand": 4,
       "trend": "stable",
-      "wanted": 13,
-      "offered": 26,
+      "wanted": 16,
+      "offered": 28,
       "changed_on": "2026-12-25"
     },
     {
@@ -759,8 +759,8 @@
       "value": null,
       "demand": 6,
       "trend": "overpaid",
-      "wanted": 150,
-      "offered": 40,
+      "wanted": 136,
+      "offered": 42,
       "changed_on": "2026-11-13"
     },
     {
@@ -769,8 +769,8 @@
       "value": null,
       "demand": 4,
       "trend": "overpaid",
-      "wanted": 17,
-      "offered": 4,
+      "wanted": 19,
+      "offered": 3,
       "changed_on": "2026-11-13"
     },
     {
@@ -779,8 +779,8 @@
       "value": null,
       "demand": 10,
       "trend": "overpaid",
-      "wanted": 125,
-      "offered": 55,
+      "wanted": 127,
+      "offered": 63,
       "changed_on": "2026-11-25"
     },
     {
@@ -789,8 +789,8 @@
       "value": 2790000000,
       "demand": 9,
       "trend": "stable",
-      "wanted": 650,
-      "offered": 113,
+      "wanted": 648,
+      "offered": 123,
       "changed_on": "2026-12-18"
     },
     {
@@ -799,8 +799,8 @@
       "value": 825000000,
       "demand": 9,
       "trend": "stable",
-      "wanted": 2683,
-      "offered": 357,
+      "wanted": 2641,
+      "offered": 354,
       "changed_on": "2026-12-18"
     },
     {
@@ -809,8 +809,8 @@
       "value": 1200000000,
       "demand": 4,
       "trend": "stable",
-      "wanted": 106,
-      "offered": 48,
+      "wanted": 113,
+      "offered": 46,
       "changed_on": "2026-12-18"
     },
     {
@@ -819,8 +819,8 @@
       "value": 60000000,
       "demand": 10,
       "trend": "overpaid",
-      "wanted": 10099,
-      "offered": 6592,
+      "wanted": 9921,
+      "offered": 6436,
       "changed_on": "2026-11-28"
     },
     {
@@ -829,8 +829,8 @@
       "value": 2490000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 10096,
-      "offered": 6590,
+      "wanted": 9921,
+      "offered": 6436,
       "changed_on": "2026-11-28"
     },
     {
@@ -839,8 +839,8 @@
       "value": 480000000,
       "demand": 3,
       "trend": "stable",
-      "wanted": 130,
-      "offered": 37,
+      "wanted": 135,
+      "offered": 31,
       "changed_on": "2026-12-18"
     },
     {
@@ -849,8 +849,8 @@
       "value": 270000000,
       "demand": 10,
       "trend": "overpaid",
-      "wanted": 7817,
-      "offered": 1209,
+      "wanted": 7907,
+      "offered": 1164,
       "changed_on": "2026-11-25"
     },
     {
@@ -860,7 +860,7 @@
       "demand": 10,
       "trend": "overpaid",
       "wanted": 2626,
-      "offered": 696,
+      "offered": 672,
       "changed_on": "2026-11-15"
     },
     {
@@ -869,8 +869,8 @@
       "value": 300000000,
       "demand": 10,
       "trend": "overpaid",
-      "wanted": 2772,
-      "offered": 604,
+      "wanted": 2785,
+      "offered": 583,
       "changed_on": "2026-11-15"
     },
     {
@@ -879,8 +879,8 @@
       "value": 180000000,
       "demand": 8,
       "trend": "overpaid",
-      "wanted": 833,
-      "offered": 136,
+      "wanted": 853,
+      "offered": 134,
       "changed_on": "2026-11-15"
     },
     {
@@ -889,8 +889,8 @@
       "value": 180000000,
       "demand": 9,
       "trend": "overpaid",
-      "wanted": 1987,
-      "offered": 215,
+      "wanted": 2072,
+      "offered": 204,
       "changed_on": "2026-11-15"
     },
     {
@@ -899,8 +899,8 @@
       "value": 6300000000,
       "demand": 8,
       "trend": "stable",
-      "wanted": 489,
-      "offered": 270,
+      "wanted": 501,
+      "offered": 284,
       "changed_on": "2026-12-25"
     },
     {
@@ -909,8 +909,8 @@
       "value": 360000000,
       "demand": 5,
       "trend": "stable",
-      "wanted": 6226,
-      "offered": 10940,
+      "wanted": 5607,
+      "offered": 10824,
       "changed_on": "2026-12-25"
     },
     {
@@ -919,8 +919,8 @@
       "value": 390000000,
       "demand": 5,
       "trend": "stable",
-      "wanted": 3193,
-      "offered": 7086,
+      "wanted": 2779,
+      "offered": 6889,
       "changed_on": "2026-12-25"
     },
     {
@@ -929,8 +929,8 @@
       "value": 6810000000,
       "demand": 8,
       "trend": "overpaid",
-      "wanted": 148,
-      "offered": 89,
+      "wanted": 150,
+      "offered": 91,
       "changed_on": "2026-12-25"
     },
     {
@@ -939,8 +939,8 @@
       "value": 80000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 8775,
-      "offered": 6710,
+      "wanted": 8809,
+      "offered": 6547,
       "changed_on": "2026-11-28"
     },
     {
@@ -949,8 +949,8 @@
       "value": 3240000000,
       "demand": 6,
       "trend": "underpaid",
-      "wanted": 8771,
-      "offered": 6705,
+      "wanted": 8809,
+      "offered": 6547,
       "changed_on": "2026-11-28"
     },
     {
@@ -959,8 +959,8 @@
       "value": 180000000,
       "demand": 4,
       "trend": "stable",
-      "wanted": 235,
-      "offered": 284,
+      "wanted": 207,
+      "offered": 267,
       "changed_on": "2026-11-24"
     },
     {
@@ -969,8 +969,8 @@
       "value": 140000000,
       "demand": 3,
       "trend": "stable",
-      "wanted": 212,
-      "offered": 232,
+      "wanted": 202,
+      "offered": 219,
       "changed_on": "2026-12-11"
     },
     {
@@ -979,8 +979,8 @@
       "value": 15000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 210,
-      "offered": 852,
+      "wanted": 195,
+      "offered": 815,
       "changed_on": "2026-12-21"
     },
     {
@@ -989,8 +989,8 @@
       "value": 100000000,
       "demand": 3,
       "trend": "stable",
-      "wanted": 296,
-      "offered": 474,
+      "wanted": 276,
+      "offered": 454,
       "changed_on": "2026-12-18"
     },
     {
@@ -999,8 +999,8 @@
       "value": 90000000,
       "demand": 4,
       "trend": "stable",
-      "wanted": 617,
-      "offered": 2074,
+      "wanted": 594,
+      "offered": 2001,
       "changed_on": "2026-12-21"
     },
     {
@@ -1009,8 +1009,8 @@
       "value": 700000000,
       "demand": 6,
       "trend": "stable",
-      "wanted": 584,
-      "offered": 563,
+      "wanted": 571,
+      "offered": 523,
       "changed_on": "2026-12-25"
     },
     {
@@ -1019,8 +1019,8 @@
       "value": 370000000,
       "demand": 6,
       "trend": "stable",
-      "wanted": 482,
-      "offered": 414,
+      "wanted": 470,
+      "offered": 391,
       "changed_on": "2026-12-25"
     },
     {
@@ -1029,8 +1029,8 @@
       "value": 930000000,
       "demand": 7,
       "trend": "overpaid",
-      "wanted": 1753,
-      "offered": 1466,
+      "wanted": 1782,
+      "offered": 1333,
       "changed_on": "2026-12-25"
     },
     {
@@ -1039,8 +1039,8 @@
       "value": 60000000,
       "demand": 3,
       "trend": "fluctuating",
-      "wanted": 292,
-      "offered": 2249,
+      "wanted": 279,
+      "offered": 2682,
       "changed_on": "2026-12-25"
     },
     {
@@ -1049,8 +1049,8 @@
       "value": 30000000,
       "demand": 10,
       "trend": "overpaid",
-      "wanted": 9568,
-      "offered": 8909,
+      "wanted": 9258,
+      "offered": 8663,
       "changed_on": "2026-11-28"
     },
     {
@@ -1059,8 +1059,8 @@
       "value": 2370000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 9584,
-      "offered": 8915,
+      "wanted": 9258,
+      "offered": 8663,
       "changed_on": "2026-11-28"
     },
     {
@@ -1069,8 +1069,8 @@
       "value": 25000000,
       "demand": 3,
       "trend": "stable",
-      "wanted": 224,
-      "offered": 869,
+      "wanted": 195,
+      "offered": 808,
       "changed_on": "2026-11-24"
     },
     {
@@ -1079,8 +1079,8 @@
       "value": 450000000,
       "demand": 6,
       "trend": "stable",
-      "wanted": 110,
-      "offered": 171,
+      "wanted": 104,
+      "offered": 160,
       "changed_on": "2026-12-25"
     },
     {
@@ -1089,8 +1089,8 @@
       "value": 490000000,
       "demand": 4,
       "trend": "stable",
-      "wanted": 82,
-      "offered": 66,
+      "wanted": 81,
+      "offered": 60,
       "changed_on": "2026-12-18"
     },
     {
@@ -1099,8 +1099,8 @@
       "value": 420000000,
       "demand": 4,
       "trend": "stable",
-      "wanted": 53,
-      "offered": 58,
+      "wanted": 47,
+      "offered": 49,
       "changed_on": "2026-12-18"
     },
     {
@@ -1110,7 +1110,7 @@
       "demand": 4,
       "trend": "stable",
       "wanted": 64,
-      "offered": 61,
+      "offered": 62,
       "changed_on": "2026-12-18"
     },
     {
@@ -1119,8 +1119,8 @@
       "value": 2070000000,
       "demand": 7,
       "trend": "stable",
-      "wanted": 1203,
-      "offered": 497,
+      "wanted": 1213,
+      "offered": 483,
       "changed_on": "2026-12-22"
     },
     {
@@ -1129,8 +1129,8 @@
       "value": 3450000000,
       "demand": 8,
       "trend": "overpaid",
-      "wanted": 436,
-      "offered": 356,
+      "wanted": 448,
+      "offered": 344,
       "changed_on": "2026-12-25"
     },
     {
@@ -1139,8 +1139,8 @@
       "value": 15000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 176,
-      "offered": 681,
+      "wanted": 164,
+      "offered": 595,
       "changed_on": "2026-11-27"
     },
     {
@@ -1149,8 +1149,8 @@
       "value": 1240000000,
       "demand": 7,
       "trend": "underpaid",
-      "wanted": 4087,
-      "offered": 4548,
+      "wanted": 3868,
+      "offered": 4283,
       "changed_on": "2026-12-25"
     },
     {
@@ -1159,8 +1159,8 @@
       "value": 11400000000,
       "demand": 8,
       "trend": "underpaid",
-      "wanted": 618,
-      "offered": 671,
+      "wanted": 647,
+      "offered": 664,
       "changed_on": "2026-12-25"
     },
     {
@@ -1169,8 +1169,8 @@
       "value": 20000000,
       "demand": 8,
       "trend": "stable",
-      "wanted": 4157,
-      "offered": 6690,
+      "wanted": 4037,
+      "offered": 6431,
       "changed_on": "2026-11-28"
     },
     {
@@ -1179,8 +1179,8 @@
       "value": 2280000000,
       "demand": 6,
       "trend": "underpaid",
-      "wanted": 4163,
-      "offered": 6698,
+      "wanted": 4037,
+      "offered": 6431,
       "changed_on": "2026-11-28"
     },
     {
@@ -1189,8 +1189,8 @@
       "value": 8340000000,
       "demand": 8,
       "trend": "underpaid",
-      "wanted": 581,
-      "offered": 449,
+      "wanted": 610,
+      "offered": 461,
       "changed_on": "2026-12-25"
     },
     {
@@ -1199,8 +1199,8 @@
       "value": 8680000000,
       "demand": 8,
       "trend": "underpaid",
-      "wanted": 286,
-      "offered": 307,
+      "wanted": 295,
+      "offered": 298,
       "changed_on": "2026-12-25"
     },
     {
@@ -1209,8 +1209,8 @@
       "value": 2400000000,
       "demand": 8,
       "trend": "overpaid",
-      "wanted": 1898,
-      "offered": 1282,
+      "wanted": 1843,
+      "offered": 1314,
       "changed_on": "2026-12-24"
     },
     {
@@ -1219,8 +1219,8 @@
       "value": 1240000000,
       "demand": 7,
       "trend": "underpaid",
-      "wanted": 3104,
-      "offered": 2929,
+      "wanted": 3056,
+      "offered": 2734,
       "changed_on": "2026-12-25"
     },
     {
@@ -1229,8 +1229,8 @@
       "value": 10000000,
       "demand": 5,
       "trend": "stable",
-      "wanted": 948,
-      "offered": 4649,
+      "wanted": 894,
+      "offered": 4399,
       "changed_on": "2026-11-28"
     },
     {
@@ -1239,8 +1239,8 @@
       "value": 2220000000,
       "demand": 4,
       "trend": "underpaid",
-      "wanted": 948,
-      "offered": 4653,
+      "wanted": 894,
+      "offered": 4399,
       "changed_on": "2026-11-28"
     },
     {
@@ -1249,8 +1249,8 @@
       "value": 3340000000,
       "demand": 7,
       "trend": "underpaid",
-      "wanted": 1055,
-      "offered": 1639,
+      "wanted": 1035,
+      "offered": 1644,
       "changed_on": "2026-12-25"
     },
     {
@@ -1259,8 +1259,8 @@
       "value": 15000000,
       "demand": 2,
       "trend": "fluctuating",
-      "wanted": 200,
-      "offered": 1069,
+      "wanted": 223,
+      "offered": 1283,
       "changed_on": "2026-12-25"
     },
     {
@@ -1269,8 +1269,8 @@
       "value": 850000000,
       "demand": 7,
       "trend": "fluctuating",
-      "wanted": 2728,
-      "offered": 4750,
+      "wanted": 3151,
+      "offered": 6037,
       "changed_on": "2026-12-25"
     },
     {
@@ -1279,8 +1279,8 @@
       "value": 2070000000,
       "demand": 8,
       "trend": "stable",
-      "wanted": 737,
-      "offered": 1514,
+      "wanted": 726,
+      "offered": 1452,
       "changed_on": "2026-12-24"
     },
     {
@@ -1289,7 +1289,7 @@
       "value": 13320000000,
       "demand": 7,
       "trend": "fluctuating",
-      "wanted": 67,
+      "wanted": 63,
       "offered": 58,
       "changed_on": "2026-12-25"
     },
@@ -1299,8 +1299,8 @@
       "value": 13200000000,
       "demand": 10,
       "trend": "fluctuating",
-      "wanted": 1401,
-      "offered": 858,
+      "wanted": 1607,
+      "offered": 1055,
       "changed_on": "2026-12-25"
     },
     {
@@ -1309,8 +1309,8 @@
       "value": 17350000000,
       "demand": 10,
       "trend": "fluctuating",
-      "wanted": 69,
-      "offered": 175,
+      "wanted": 82,
+      "offered": 233,
       "changed_on": "2026-12-25"
     },
     {
@@ -1319,8 +1319,8 @@
       "value": 210000000,
       "demand": 6,
       "trend": "stable",
-      "wanted": 8126,
-      "offered": 26695,
+      "wanted": 7539,
+      "offered": 25680,
       "changed_on": "2026-12-24"
     },
     {
@@ -1329,8 +1329,8 @@
       "value": 10000000,
       "demand": 1,
       "trend": "stable",
-      "wanted": 384,
-      "offered": 795,
+      "wanted": 370,
+      "offered": 738,
       "changed_on": "2026-11-24"
     },
     {
@@ -1339,8 +1339,8 @@
       "value": 340000000,
       "demand": 8,
       "trend": "stable",
-      "wanted": 7992,
-      "offered": 6553,
+      "wanted": 8146,
+      "offered": 6260,
       "changed_on": "2026-12-11"
     },
     {
@@ -1349,8 +1349,8 @@
       "value": 4050000000,
       "demand": 6,
       "trend": "underpaid",
-      "wanted": 7992,
-      "offered": 6553,
+      "wanted": 8146,
+      "offered": 6260,
       "changed_on": "2026-12-11"
     },
     {
@@ -1359,8 +1359,8 @@
       "value": 180000000,
       "demand": 5,
       "trend": "fluctuating",
-      "wanted": 600,
-      "offered": 4163,
+      "wanted": 725,
+      "offered": 5287,
       "changed_on": "2026-12-25"
     },
     {
@@ -1369,8 +1369,8 @@
       "value": 25950000000,
       "demand": 7,
       "trend": "fluctuating",
-      "wanted": 155,
-      "offered": 147,
+      "wanted": 151,
+      "offered": 144,
       "changed_on": "2026-12-25"
     },
     {
@@ -1379,8 +1379,8 @@
       "value": 3910000000,
       "demand": 10,
       "trend": "fluctuating",
-      "wanted": 1251,
-      "offered": 1684,
+      "wanted": 1481,
+      "offered": 2168,
       "changed_on": "2026-12-25"
     },
     {
@@ -1389,8 +1389,8 @@
       "value": 2550000000,
       "demand": 8,
       "trend": "overpaid",
-      "wanted": 1829,
-      "offered": 1252,
+      "wanted": 1774,
+      "offered": 1245,
       "changed_on": "2026-12-24"
     },
     {
@@ -1399,8 +1399,8 @@
       "value": 25000000,
       "demand": 2,
       "trend": "stable",
-      "wanted": 278,
-      "offered": 1212,
+      "wanted": 256,
+      "offered": 1141,
       "changed_on": "2026-12-21"
     },
     {
@@ -1409,8 +1409,8 @@
       "value": 2550000000,
       "demand": 9,
       "trend": "fluctuating",
-      "wanted": 915,
-      "offered": 1887,
+      "wanted": 1069,
+      "offered": 2398,
       "changed_on": "2026-12-25"
     },
     {
@@ -1419,8 +1419,8 @@
       "value": 440000000,
       "demand": 7,
       "trend": "fluctuating",
-      "wanted": 3509,
-      "offered": 6795,
+      "wanted": 2839,
+      "offered": 6248,
       "changed_on": "2026-12-25"
     },
     {
@@ -1429,8 +1429,8 @@
       "value": 260000000,
       "demand": 5,
       "trend": "fluctuating",
-      "wanted": 462,
-      "offered": 4031,
+      "wanted": 531,
+      "offered": 5176,
       "changed_on": "2026-12-25"
     },
     {
@@ -1439,51 +1439,75 @@
       "value": 12580000000,
       "demand": 7,
       "trend": "fluctuating",
-      "wanted": 57,
+      "wanted": 54,
       "offered": 74,
       "changed_on": "2026-12-25"
     }
   ],
   "changes": [
     {
-      "name": "Starlight Gravity",
+      "name": "Rabid Dog Blade",
       "type": "limited",
-      "old_value": 570000000,
-      "new_value": 750000000,
-      "percent": 32,
-      "when": "19 Dec"
+      "old_value": 21800000000,
+      "new_value": 26000000000,
+      "percent": 19,
+      "when": "Yesterday"
+    },
+    {
+      "name": "Runic Fiend (Yeti)",
+      "type": "limited",
+      "old_value": 2190000000,
+      "new_value": 2550000000,
+      "percent": 16,
+      "when": "24 Dec"
+    },
+    {
+      "name": "Divine Portal",
+      "type": "limited",
+      "old_value": 2100000000,
+      "new_value": 2400000000,
+      "percent": 14,
+      "when": "24 Dec"
+    },
+    {
+      "name": "Doghouse (Frame Break)",
+      "type": "limited",
+      "old_value": 11800000000,
+      "new_value": 13300000000,
+      "percent": 13,
+      "when": "Yesterday"
+    },
+    {
+      "name": "Meme-Meme",
+      "type": "limited",
+      "old_value": 6120000000,
+      "new_value": 6810000000,
+      "percent": 11,
+      "when": "Yesterday"
     },
     {
       "name": "Requiem Eagle",
       "type": "limited",
-      "old_value": 220000000,
-      "new_value": 90000000,
-      "percent": -59,
+      "old_value": 210000000,
+      "new_value": 60000000,
+      "percent": -71,
       "when": "Yesterday"
     },
     {
-      "name": "Venom",
-      "type": "fruit",
-      "old_value": 220000000,
-      "new_value": 140000000,
-      "percent": -36,
-      "when": "Today"
-    },
-    {
-      "name": "Bluesteel Rocket",
+      "name": "Starlight Gravity",
       "type": "limited",
-      "old_value": 30000000,
-      "new_value": 20000000,
-      "percent": -33,
+      "old_value": 570000000,
+      "new_value": 440000000,
+      "percent": -23,
       "when": "Yesterday"
     },
     {
-      "name": "Frosty (Frame Break)",
+      "name": "Fiend (Yeti)",
       "type": "limited",
-      "old_value": 23300000000,
-      "new_value": 17400000000,
-      "percent": -25,
-      "when": "Today"
+      "old_value": 1360000000,
+      "new_value": 1240000000,
+      "percent": -9,
+      "when": "Yesterday"
     }
   ]
 }
